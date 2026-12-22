@@ -19,8 +19,8 @@
   --gutter: clamp(18px, 2.5vw, 36px);
   --rail: 54px;
   --motion-quick: 100ms;
-  --motion-standard: 160ms;
-  --motion-expand: 240ms;
+  --motion-standard: 230ms;
+  --motion-expand: 390ms;
   --ease-arrive: cubic-bezier(.2, .8, .2, 1);
   --ease-depart: cubic-bezier(.4, 0, 1, 1);
 }
@@ -95,7 +95,12 @@ img { display: block; max-width: 100%; }
   color: #c5c5c5;
   text-underline-offset: 5px;
 }
-.rail-links a:hover, .rail-links a[aria-current] { color: var(--white); text-decoration: underline; }
+.rail-links a:hover, .rail-links a:focus-visible { color: var(--white); text-decoration: underline; }
+.rail-links a[aria-current] { color: var(--acid); font-weight: 650; }
+
+html:has(body[data-page="inicio"]) { scroll-padding: 0; }
+body[data-page="inicio"] { padding-bottom: 0; }
+.opening, .overview { scroll-snap-align: start; scroll-snap-stop: always; }
 
 .opening {
   position: relative;
@@ -109,8 +114,35 @@ img { display: block; max-width: 100%; }
   background: var(--black);
 }
 .opening canvas { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; }
-.opening-emblem { width: clamp(178px, 24vw, 350px); }
-.opening-emblem img { width: 100%; height: auto; }
+.opening-emblem {
+  display: grid;
+  justify-items: center;
+  gap: clamp(6px, 1.4dvh, 18px);
+  font-size: clamp(21px, 2.3vw, 36px);
+  font-weight: 550;
+  letter-spacing: -.055em;
+  text-shadow: 0 1px 9px #000;
+}
+.opening-emblem img { width: min(52vw, 32dvh, 320px); height: auto; }
+.opening-emblem b { color: var(--acid); font-weight: 820; }
+.explore {
+  position: absolute;
+  bottom: max(5dvh, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 48px;
+  padding: 0 20px 0 24px;
+  border-radius: 99px;
+  color: var(--black);
+  background: var(--acid);
+  box-shadow: 0 0 0 4px var(--black);
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+.explore:is(:hover, :focus-visible) { background: white; }
+.explore:focus-visible { outline-color: white; outline-offset: 6px; }
 
 .intro, .page-heading, .guide-header {
   display: grid;
@@ -118,7 +150,7 @@ img { display: block; max-width: 100%; }
   align-items: end;
   gap: 29px;
 }
-.intro { padding-block: clamp(48px, 6vw, 90px) clamp(30px, 4vw, 60px); }
+.intro { padding-bottom: clamp(26px, 5dvh, 60px); }
 .intro-game { font-weight: 650; font-size: 14px; margin-bottom: 15px; }
 .intro > p, .page-heading > p, .guide-header > p {
   max-width: 34ch;
@@ -128,7 +160,13 @@ img { display: block; max-width: 100%; }
 }
 .page-heading { padding-block: clamp(42px, 6vw, 80px) clamp(28px, 4vw, 54px); }
 
-.overview { padding-bottom: clamp(46px, 8vw, 110px); }
+.overview {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100dvh;
+  padding-block: clamp(28px, 5dvh, 72px) calc(var(--rail) + clamp(28px, 5dvh, 72px));
+}
 .overview-links a {
   display: grid;
   grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) auto;
@@ -145,8 +183,17 @@ img { display: block; max-width: 100%; }
   overflow-wrap: anywhere;
 }
 .overview-links p { max-width: 38ch; color: var(--muted); line-height: 1.4; }
-.overview-links span { font-size: 19px; }
-.overview-links a:hover h2 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.overview-links span {
+  display: grid;
+  place-items: center;
+  width: clamp(36px, 3.5vw, 50px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: clamp(18px, 2vw, 28px);
+}
+.overview-links a:is(:hover, :focus-visible) span { background: var(--acid); }
+.overview-links a:is(:hover, :focus-visible) p { color: var(--black); }
 
 .showcase {
   color: var(--white);
@@ -238,17 +285,42 @@ img { display: block; max-width: 100%; }
   outline: 0;
   font-size: 14px;
 }
-.category-list { display: flex; flex-wrap: wrap; gap: 7px; padding-block: 16px; border-block: 1px solid var(--black); }
+.category-list {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-block: 16px;
+  border-block: 1px solid var(--black);
+}
+.category-ink {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  filter: url(#merge-ink);
+}
+.category-ink span {
+  position: absolute;
+  inset: 0 auto auto 0;
+  border-radius: 99px;
+  background: var(--acid);
+}
 .category {
-  min-height: 36px;
-  padding: 5px 13px;
-  background: var(--white);
+  flex-grow: 1;
+  min-height: 42px;
+  padding: 6px 12px;
+  background: transparent;
+  color: var(--black);
+  font-weight: 540;
   border: 1px solid #a9a9a9;
   border-radius: 90px;
   font-size: 13px;
 }
-.category:hover { border-color: var(--black); background: #f3f3f3; }
-.category[aria-pressed="true"] { color: var(--black); border-color: var(--black); }
+.category:hover { border-color: var(--black); background: #00000008; }
+.category[aria-pressed="true"] { background: var(--acid); border-color: var(--black); }
+.category-list:has(.category-ink) .category { background: transparent; }
 .catalog-meta { align-items: center; margin-block: 12px 18px; font-size: 13px; color: var(--muted); }
 .sort select { min-height: 36px; border: 0; color: var(--black); background: var(--white); cursor: pointer; }
 .weapon-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px clamp(14px, 2vw, 26px); }
@@ -373,6 +445,8 @@ img { display: block; max-width: 100%; }
 }
 .map-view { display: grid; cursor: pointer; }
 .map-view span {
+  position: relative;
+  isolation: isolate;
   display: grid;
   place-items: center;
   min-height: 44px;
@@ -388,8 +462,7 @@ img { display: block; max-width: 100%; }
 .map-view input:checked + span { color: var(--black); border-color: var(--black); }
 .map-view input:focus-visible + span { outline: 2px solid var(--black); outline-offset: 3px; }
 
-:is(.category, .map-view span) { position: relative; isolation: isolate; }
-:is(.category, .map-view span)::before {
+.map-view span::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -398,7 +471,7 @@ img { display: block; max-width: 100%; }
   background: var(--acid);
   clip-path: inset(0 100% 0 0);
 }
-:is(.category[aria-pressed="true"], .map-view input:checked + span)::before { clip-path: inset(0); }
+.map-view input:checked + span::before { clip-path: inset(0); }
 
 @media (forced-colors: active) {
   .category[aria-pressed="true"], .map-view input:checked + span { border-color: Highlight; }
@@ -633,6 +706,41 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
 .source-link { display: inline-flex; margin-top: 9px; text-decoration: underline; text-underline-offset: 3px; font-size: 12px; font-weight: 590; }
 
 @media (prefers-reduced-motion: no-preference) {
+  html:has(body[data-page="inicio"]) { scroll-snap-type: y mandatory; }
+  .explore svg { animation: point-down 1.8s ease-in-out infinite; }
+  @keyframes point-down {
+    0%, 60%, 100% { translate: 0 -2px; }
+    30% { translate: 0 4px; }
+  }
+  .opening-emblem img { transition: scale var(--motion-expand) var(--ease-arrive); }
+  .opening-emblem:is(:hover, :focus-visible) img { scale: 1.06; }
+  .overview-links h2 { transition: translate var(--motion-expand) var(--ease-arrive); }
+  .overview-links a:is(:hover, :focus-visible) h2 { translate: 12px 0; }
+  body[data-page="inicio"] .rail { animation: show-rail .45s var(--ease-arrive); }
+  @keyframes show-rail { from { transform: translateY(100%); } }
+
+  @supports (animation-timeline: scroll()) {
+    .opening-emblem, .explore, .opening canvas, .intro, .overview-links a {
+      animation: exit-emblem linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 80dvh;
+    }
+    .opening canvas { animation-name: recede; }
+    .explore { animation-name: fade-out; animation-range-end: 26dvh; }
+    .intro, .overview-links a {
+      animation-name: enter-index;
+      animation-range: var(--start, 10dvh) calc(var(--start, 10dvh) + 52dvh);
+    }
+    .overview-links a:nth-child(1) { --start: 24dvh; }
+    .overview-links a:nth-child(2) { --start: 32dvh; }
+    .overview-links a:nth-child(3) { --start: 40dvh; }
+    .overview-links a:nth-child(4) { --start: 48dvh; }
+    @keyframes exit-emblem { to { opacity: 0; transform: translateY(32dvh) scale(.6); } }
+    @keyframes recede { to { opacity: .14; transform: translateY(42dvh); } }
+    @keyframes fade-out { to { opacity: 0; } }
+    @keyframes enter-index { from { opacity: 0; transform: translateY(48px); } }
+  }
+
   .rail { view-transition-name: archive-navigation; }
   ::view-transition { pointer-events: none; }
   ::view-transition-group(root), ::view-transition-group(archive-navigation) {
@@ -648,7 +756,7 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
   }
   @keyframes leave-page { to { opacity: .7; } }
   @keyframes enter-page {
-    from { opacity: .35; clip-path: inset(0 24% 0 0); }
+    from { opacity: .25; clip-path: inset(0 55% 0 0); }
     to { opacity: 1; clip-path: inset(0); }
   }
 
@@ -658,9 +766,12 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
   .category:active, .pill:active, .detail-close:active, .detail-nav a:active, .map-view:active span {
     scale: .97;
   }
-  :is(.category, .map-view span)::before { transition: clip-path var(--motion-standard) var(--ease-arrive); }
+  .map-view span::before { transition: clip-path var(--motion-standard) var(--ease-arrive); }
   @media (hover: hover) {
-    .category:hover, .pill:hover, .map-view:hover span { translate: 0 -2px; }
+    .pill:hover, .map-view:hover span { translate: 0 -3px; }
+    .category:hover:not([aria-pressed="true"]) { box-shadow: inset 0 0 0 1px var(--black); }
+    .weapon-card img, .exhibit img { transition: scale var(--motion-expand) var(--ease-arrive), filter var(--motion-standard); }
+    .weapon-card:hover img, .exhibit:hover img { scale: 1.035; filter: none; }
   }
 
   .overview-links a > span, .card-title > span, .circle-arrow {
@@ -669,21 +780,21 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
   .overview-links a:is(:hover, :focus-visible) > span,
   .weapon-card:is(:hover, :focus-visible) .card-title > span,
   .exhibit:is(:hover, :focus-visible) .circle-arrow {
-    translate: 2px -2px;
+    translate: 4px -4px;
   }
 
   .detail-nav::before {
     transition: inset-inline-start var(--motion-standard) ease-in-out, width var(--motion-standard) ease-in-out;
   }
   .weapon-card.is-new, .empty-search:not([hidden]), .detail-panel.is-changing-view, .map-panel.is-changing-view > * {
-    animation: reveal-content var(--motion-standard) var(--ease-arrive);
+    animation: reveal-content var(--motion-expand) var(--ease-arrive);
   }
   .weapon-card.is-new { animation-delay: var(--reveal-delay, 0ms); animation-fill-mode: backwards; }
-  @keyframes reveal-content { from { opacity: .65; } }
+  @keyframes reveal-content { from { opacity: .15; transform: translateY(18px); } }
 
   .is-revealing { animation: reveal-section var(--motion-expand) var(--ease-arrive); }
   @keyframes reveal-section {
-    from { opacity: .72; clip-path: inset(0 9% 0 0); }
+    from { opacity: .4; clip-path: inset(0 24% 0 0); }
     to { opacity: 1; clip-path: inset(0); }
   }
 
@@ -722,13 +833,17 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
   #weapon-detail[open]::backdrop { background-color: #000b; }
 
   @starting-style {
-    #weapon-detail[open] { opacity: 0; transform: translateY(12px) scale(.985); }
+    #weapon-detail[open] { opacity: 0; transform: translateY(32px) scale(.95); }
     #weapon-detail[open]::backdrop { background-color: transparent; }
   }
 
   .stat-fill { transform: scaleX(0); transform-origin: left center; }
-  .stat-track.is-visible .stat-fill { animation: grow-stat 480ms var(--ease-arrive) var(--stat-delay) both; }
+  .stat-track.is-visible .stat-fill { animation: grow-stat 680ms var(--ease-arrive) var(--stat-delay) both; }
   @keyframes grow-stat { to { transform: scaleX(1); } }
+}
+
+@media (min-width: 740px) and (max-width: 1249px) {
+  .category-list { display: grid; grid-template-columns: repeat(5, auto); }
 }
 
 @media (max-width: 900px) {
@@ -756,7 +871,9 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
   .brand { gap: 5px; font-size: 12px; }
   .brand img { width: 18px; height: 18px; }
   .brand b { display: none; }
-  .opening-emblem { width: min(52vw, 230px); }
+  .intro .display { font-size: min(14vw, 80px); }
+  .category { min-height: 44px; padding-inline: 10px; }
+  .search input { font-size: 16px; }
   .intro, .page-heading, .guide-header { grid-template-columns: 1fr; gap: 13px; }
   .intro-game { margin-bottom: 10px; }
   .overview-links a { grid-template-columns: minmax(0, 1fr) auto; gap: 5px 16px; }
@@ -785,6 +902,10 @@ body:has(#weapon-detail[open]) { overflow: hidden; }
 @media (max-width: 375px) {
   .brand span { display: none; }
   .rail-links { gap: 13px; }
+}
+
+@media (max-width: 350px) {
+  .category-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

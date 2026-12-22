@@ -1,5 +1,6 @@
 import { renderNavigation, revealOnScroll } from './site.js';
 import { escapeHtml, perksList, sourceLink } from './components.js';
+import { createCategoryMotion } from './category-motion.js';
 import weapons from './data/weapons.json';
 import loadouts from './data/loadouts.json';
 import { perkClasses, perksSource } from './data/guides.js';
@@ -95,7 +96,6 @@ const statVisibility = new IntersectionObserver((entries, observer) => {
   }
 }, { root: dialog, threshold: 0.5 });
 
-let selectedFamily = '';
 let visibleCount = pageSize;
 let detailOpener;
 let currentDetail = '';
@@ -115,7 +115,7 @@ function weaponCard(weapon, revealIndex) {
   const view = classesPage ? 'clase' : 'estadisticas';
   const info = slotSummary(weapon);
   const reveal = revealIndex !== undefined;
-  const timing = reveal ? `style="--reveal-delay: ${Math.min(revealIndex, 6) * 16}ms"` : '';
+  const timing = reveal ? `style="--reveal-delay: ${Math.min(revealIndex, 5) * 36}ms"` : '';
   return `
     <a class="weapon-card${reveal ? ' is-new' : ''}" href="#arma/${id}/${view}" data-weapon-link ${timing}>
       ${weaponImage(weapon)}
@@ -137,6 +137,7 @@ function slotSummary(weapon) {
 }
 
 function renderCatalog({ appendFrom = 0, reveal = false } = {}) {
+  const selectedFamily = categories.querySelector('[aria-pressed="true"]').dataset.family;
   const query = searchKey(search.value);
   const filtered = defaultOrder.filter((weapon) => {
     const matchesFamily = !selectedFamily || weapon.family === selectedFamily;
@@ -164,9 +165,6 @@ function renderCatalog({ appendFrom = 0, reveal = false } = {}) {
 
 function applyFilters(reveal = false) {
   visibleCount = pageSize;
-  for (const button of categories.children) {
-    button.setAttribute('aria-pressed', String(button.dataset.family === selectedFamily));
-  }
   renderCatalog({ reveal });
 }
 
@@ -330,10 +328,11 @@ categories.innerHTML = [['', 'Todas'], ...Object.entries(families)].map(([family
   `<button class="category" type="button" data-family="${family}" aria-pressed="${family === ''}">${name}</button>`
 ).join('');
 
+const selectCategory = createCategoryMotion(categories);
 categories.addEventListener('click', (event) => {
   const button = event.target.closest('button');
-  if (!button) return;
-  selectedFamily = button.dataset.family;
+  if (!button || button.getAttribute('aria-pressed') === 'true') return;
+  selectCategory(button);
   applyFilters(true);
 });
 
@@ -341,7 +340,7 @@ search.addEventListener('input', () => applyFilters());
 sort.addEventListener('change', () => applyFilters(true));
 document.querySelector('#reset-search').addEventListener('click', () => {
   search.value = '';
-  selectedFamily = '';
+  selectCategory(categories.querySelector('[data-family=""]'));
   applyFilters(true);
   search.focus();
 });
