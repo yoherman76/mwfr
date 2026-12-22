@@ -1,0 +1,2334 @@
+[
+  {
+    "id": "crash",
+    "name": "Crash",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un helicóptero derribado ocupa el centro de un barrio con callejones, tiendas y azoteas.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Crash",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Crash-Map.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Crash"
+    },
+    "zones": [
+      "Apartment",
+      "Curved Street",
+      "Hill",
+      "Alley",
+      "Sandbags",
+      "Courtyard",
+      "Lamp Shop",
+      "Pillars",
+      "Arches",
+      "Crash",
+      "Restaurant",
+      "Generators",
+      "Pharmacy",
+      "Broken Wall",
+      "Passage",
+      "Overlook",
+      "Barbershop",
+      "Electronics",
+      "Garage"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Crash-Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Crash"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#CRASH",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220303.jpg",
+          "width": 822,
+          "height": 447,
+          "alt": "Rotación numerada de Punto caliente en Crash"
+        },
+        "points": [
+          "Crash",
+          "Barbershop",
+          "Restaurant",
+          "Alley",
+          "Hill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gun-runner",
+    "name": "Gun Runner",
+    "modes": [
+      "standard"
+    ],
+    "description": "Complejo industrial con una mina, almacenes y un patio ferroviario conectado por tres recorridos.",
+    "source": "https://blog.activision.com/call-of-duty/2019-11/Modern-Warfare-Tactical-Map-Intel-Gun-Runner",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-gun-runner/MW_GUNRUNNER_MAP.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Gun Runner"
+    },
+    "zones": [
+      "Driveway",
+      "Parking Lot",
+      "Shipping Warehouse",
+      "Loading Zone",
+      "Smokestack",
+      "Forest",
+      "Head Frame",
+      "Cargo Containers",
+      "Center Platform",
+      "Mine Entrance",
+      "Furnace",
+      "Boiler Room",
+      "Crawl Space",
+      "Office",
+      "Minecarts",
+      "Back Alley",
+      "Reservoir",
+      "Showers",
+      "Train Yard",
+      "Water Tower",
+      "Rooftop",
+      "Dumpsters",
+      "Munition Depot",
+      "Back Lot"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-gun-runner/MW_GUNRUNNER_ZONES.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Gun Runner"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#GUN-RUNNER",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220348.jpg",
+          "width": 949,
+          "height": 759,
+          "alt": "Rotación numerada de Punto caliente en Gun Runner"
+        },
+        "points": [
+          "Center Platform",
+          "Munition Depot",
+          "Mine Entrance",
+          "Cargo Containers",
+          "Shipping Warehouse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shoot-house",
+    "name": "Shoot House",
+    "modes": [
+      "standard"
+    ],
+    "description": "Instalación de entrenamiento con una línea de visión larga en el centro y dos recorridos laterales. El desguace, los contenedores y la oficina marcan el ritmo del mapa.",
+    "source": "https://blog.activision.com/es/call-of-duty/2019-11/Modern-Warfare-Tactical-Map-Intel-Shoot-House",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-shoot-house/MW_SHOOTHOUSE_MAP.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Shoot House"
+    },
+    "zones": [
+      "Alpha Gate",
+      "Courtyard",
+      "Underpass",
+      "Forklift",
+      "Office",
+      "Junkyard",
+      "Center",
+      "Containers",
+      "Main Street",
+      "Shanty Town",
+      "Back Alley",
+      "Bravo Gate"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-shoot-house/MW_SHOOTHOUSE_ZONES.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Shoot House"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#SHOOT-HOUSE",
+        "points": [
+          "Center",
+          "Shanty Town",
+          "Containers",
+          "Junkyard",
+          "Forklift"
+        ],
+        "markers": [
+          [
+            45.7,
+            49
+          ],
+          [
+            72.6,
+            75.7
+          ],
+          [
+            51.4,
+            25.6
+          ],
+          [
+            44,
+            74.5
+          ],
+          [
+            28.7,
+            28
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shipment",
+    "name": "Shipment",
+    "modes": [
+      "standard",
+      "gunfight"
+    ],
+    "description": "Patio de contenedores con cruces cortos y un centro abierto. La versión de 2019 permite subir a varios contenedores. Aparece en el multijugador y en Tiroteo.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Shipment",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Shipment_Map.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Shipment"
+    },
+    "zones": [
+      "Container Wall",
+      "Center",
+      "Van"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Shipment_Map_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Shipment"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#SHIPMENT",
+        "points": [
+          "Centro",
+          "Esquina noroeste",
+          "Esquina sureste",
+          "Esquina suroeste",
+          "Esquina noreste"
+        ],
+        "markers": [
+          [
+            49.7,
+            49.1
+          ],
+          [
+            34.4,
+            25.1
+          ],
+          [
+            63.7,
+            74.4
+          ],
+          [
+            36,
+            69.5
+          ],
+          [
+            61.4,
+            28.2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hackney-yard",
+    "name": "Hackney Yard",
+    "modes": [
+      "standard"
+    ],
+    "description": "Recinto junto al muelle con almacenes, tejados y una calle que abre las líneas de visión. El edificio del muelle contiene el punto C en Dominio.",
+    "source": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Hackney-Yard",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Hackney_Normal.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Hackney Yard"
+    },
+    "zones": [
+      "Caravan",
+      "Yellow Building",
+      "Dock Building",
+      "Dock Yard",
+      "Phonebooth",
+      "Smokestack",
+      "Office",
+      "Roof Top",
+      "Cargo Land",
+      "Warehouse",
+      "Fork Lift",
+      "Red Truck",
+      "Road",
+      "Parking",
+      "Tire Shop",
+      "Yellow Truck",
+      "Abandoned Building"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Hackney_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Hackney Yard"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#HACKNEY-YARD",
+        "points": [
+          "Warehouse",
+          "Tire Shop",
+          "Smokestack",
+          "Office",
+          "Dock Building"
+        ],
+        "markers": [
+          [
+            53.3,
+            63.7
+          ],
+          [
+            80.9,
+            46.3
+          ],
+          [
+            33.4,
+            51.1
+          ],
+          [
+            50.8,
+            27.8
+          ],
+          [
+            19.7,
+            38.5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aisle-9",
+    "name": "Aisle 9",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena dentro de Atlas Superstore, con pasillos cortos entre estanterías y cajas.",
+    "source": "https://blog.activision.com/call-of-duty/2020-05/This-Week-in-Call-of-Duty-May-18",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Aisle-9-Mini-Map-Layout.webp",
+      "width": 800,
+      "height": 504,
+      "alt": "Plano táctico de Aisle 9"
+    },
+    "zones": [
+      "Estanterías",
+      "Pasillo central",
+      "Zona de cajas"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/aisle-9",
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "al-raab-airbase",
+    "name": "Al-Raab Airbase",
+    "modes": [
+      "standard"
+    ],
+    "description": "Base aérea con espacios abiertos, un centro recreativo y varios edificios alrededor del Burger Town.",
+    "source": "https://www.dualshockers.com/al-raab-airbase-modern-warfare/",
+    "sourceName": "Call of Duty Maps · DualShockers",
+    "tacticalImage": {
+      "url": "https://static1.dualshockersimages.com/wordpress/wp-content/uploads/2021/06/alraabairbaseoverview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Vista cenital de Al-Raab Airbase"
+    },
+    "zones": [
+      "Burger Town",
+      "Hangares",
+      "Barracones",
+      "Cancha de baloncesto",
+      "Zona de entrenamiento"
+    ],
+    "hardpointNote": "La rotación de Punto caliente de este mapa sigue pendiente de verificación."
+  },
+  {
+    "id": "aniyah-incursion",
+    "name": "Aniyah Incursion",
+    "modes": [
+      "standard"
+    ],
+    "description": "Versión reducida de Aniyah Palace, concentrada en el palacio y su patio.",
+    "source": "https://blog.activision.com/call-of-duty/2020-04/Modern-Warfare-Tactical-Map-Intel-Aniyah-Incursion",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Aniyah-Tac-Map-Overview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Aniyah Incursion"
+    },
+    "zones": [
+      "Crossroads",
+      "Pool House",
+      "Swimming Pool",
+      "Tents",
+      "Palace Entrance",
+      "Palace",
+      "Cargo Containers",
+      "Palace Sandbags",
+      "Supplies",
+      "Barracks",
+      "Statue",
+      "School"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Aniyah-Tac-Map-Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Aniyah Incursion"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-04/Modern-Warfare-Tactical-Map-Intel-Aniyah-Incursion",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Aniyah-Tac-Map-HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Aniyah Incursion"
+        },
+        "points": [
+          "Palace (planta alta)",
+          "Statue",
+          "Pool House (planta alta)",
+          "Barracks",
+          "Cargo Containers",
+          "Palace (planta baja, primer punto)",
+          "Palace (planta baja, segundo punto)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aniyah-palace",
+    "name": "Aniyah Palace",
+    "modes": [
+      "ground",
+      "standard"
+    ],
+    "description": "Un palacio de varios niveles y sus jardines ocupan el centro de este mapa de gran escala.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/aniyah-palace",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-AniyahPalace-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Aniyah Palace"
+    },
+    "zones": [
+      "Palacio",
+      "Patio principal",
+      "Jardines"
+    ],
+    "hardpointNote": "Esta ficha muestra la versión de Guerra terrestre, con objetivos de captura por banderas."
+  },
+  {
+    "id": "arklov-peak",
+    "name": "Arklov Peak",
+    "modes": [
+      "standard"
+    ],
+    "description": "Pueblo nevado con un patio central, graneros y construcciones separadas por terreno abierto.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/arklov-peak",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-ArklovPeak-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Arklov Peak"
+    },
+    "zones": [
+      "Patio",
+      "Almacén de heno",
+      "Cementerio",
+      "Casa destruida",
+      "Ruinas"
+    ],
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#ARKLOV-PEAK",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428083242.jpg",
+          "width": 1031,
+          "height": 615,
+          "alt": "Rotación numerada de Punto caliente en Arklov Peak"
+        },
+        "points": [
+          "Courtyard",
+          "Hay Storage",
+          "Cemetery",
+          "Destroyed House",
+          "Ruins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atlas-superstore",
+    "name": "Atlas Superstore",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un hipermercado reúne pasillos estrechos, cámaras frigoríficas y muelles de carga.",
+    "source": "https://blog.activision.com/call-of-duty/2020-02/Modern-Warfare-Tactical-Map-Intel-Atlas-Superstore",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Atlas_MapOverview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Atlas Superstore"
+    },
+    "zones": [
+      "Backlot",
+      "Nursery",
+      "Chemicals",
+      "Overwatch",
+      "Freezers Mid",
+      "Mid Stockpile",
+      "Lumber",
+      "Weapons Stash",
+      "Storage",
+      "Toys",
+      "Loading Docks",
+      "Shipping",
+      "Alley",
+      "Burgertown",
+      "Mid Aisle",
+      "Checkout",
+      "Electronics",
+      "Pharmacy",
+      "Carpenters Office",
+      "Breakroom",
+      "Kitchen",
+      "Freezers",
+      "Security"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Atlas_Cyber_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Atlas Superstore"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-02/Modern-Warfare-Tactical-Map-Intel-Atlas-Superstore",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Atlas_Hardpoint.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Atlas Superstore"
+        },
+        "points": [
+          "Mid Stockpile",
+          "Nursery",
+          "Electronics",
+          "Toys",
+          "Freezers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atrium",
+    "name": "Atrium",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Patio casi simétrico de un palacio, con una fuente central y un corredor superior.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Atrium",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/season-1/ATRIUM_MAP.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Atrium"
+    },
+    "zones": [
+      "Árbol y fuente central",
+      "Pilares",
+      "Galería superior",
+      "Pasillo este"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "azhir-cave",
+    "name": "Azhir Cave",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un poblado de montaña y una red de cuevas conectan el exterior con varios túneles.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/azhir-cave",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-AzhirCave-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Azhir Cave"
+    },
+    "zones": [
+      "Centro del pueblo",
+      "Cueva este",
+      "Campo de fútbol",
+      "Cueva oeste",
+      "Sendero del acantilado"
+    ],
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#AZHIR-CAVE",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220237.jpg",
+          "width": 1011,
+          "height": 737,
+          "alt": "Rotación numerada de Punto caliente en Azhir Cave"
+        },
+        "points": [
+          "Town Center",
+          "Cave East",
+          "Soccer Field",
+          "Cave West",
+          "Cliff Path"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "azhir-cave-night",
+    "name": "Azhir Cave (nocturno)",
+    "modes": [
+      "standard",
+      "night"
+    ],
+    "description": "Variante nocturna del mapa de Realismo. El plano corresponde a la distribución compartida con la edición diurna.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/azhir-cave-night",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-AzhirCave-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Azhir Cave (nocturno)"
+    },
+    "zones": [
+      "Centro del pueblo",
+      "Cueva este",
+      "Campo de fútbol",
+      "Cueva oeste",
+      "Sendero del acantilado"
+    ],
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#AZHIR-CAVE",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220237.jpg",
+          "width": 1011,
+          "height": 737,
+          "alt": "Rotación numerada de Punto caliente en Azhir Cave (nocturno)"
+        },
+        "points": [
+          "Town Center",
+          "Cave East",
+          "Soccer Field",
+          "Cave West",
+          "Cliff Path"
+        ]
+      }
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/azhir-cave"
+  },
+  {
+    "id": "barakett-promenade",
+    "name": "Barakett Promenade",
+    "modes": [
+      "ground"
+    ],
+    "description": "Un corredor urbano de Guerra terrestre con cinco banderas distribuidas a lo largo del paseo.",
+    "source": "https://blog.activision.com/call-of-duty/2020-06/Modern-Warfare-Tactical-Map-Intel-Promenade",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Barakett-Promenade-Mini-Map-Layout.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Plano táctico de Barakett Promenade"
+    },
+    "zones": [
+      "Tramo de las banderas A y B",
+      "Tramo central de las banderas C y D",
+      "Extremo de la bandera E"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/barakett-promenade",
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "bazaar",
+    "name": "Bazaar",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Cruce de calles estrechas en Urzikstan, con rutas cortas a ambos lados del mercado.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/bazaar",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Bazaar-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Bazaar"
+    },
+    "zones": [
+      "Mercado",
+      "Cruce central",
+      "Calles laterales"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "broadcast",
+    "name": "Broadcast",
+    "modes": [
+      "standard"
+    ],
+    "description": "Una estación de televisión con oficinas, azotea y un aparcamiento que rodea el edificio principal.",
+    "source": "https://blog.activision.com/call-of-duty/2020-09/Call-of-Duty-Modern-Warfare-and-Warzone-Season-Six-Roadmap-and-Multiplayer-Map-Preview",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Broadcast-Mini-Map-Layout.webp",
+      "width": 986,
+      "height": 701,
+      "alt": "Plano táctico de Broadcast"
+    },
+    "zones": [
+      "Atrio",
+      "Redacción",
+      "Oficina grande",
+      "Aparcamiento",
+      "Azotea"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/broadcast",
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#BROADCAST2020929",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20201001/20201001134436.jpg",
+          "width": 958,
+          "height": 518,
+          "alt": "Rotación numerada de Punto caliente en Broadcast"
+        },
+        "points": [
+          "Atrium",
+          "Newsroom",
+          "Large office",
+          "Parking",
+          "Rooftop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cargo",
+    "name": "Cargo",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Contenedores y pasarelas cruzan la bodega de un barco con una cubierta central abierta.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Cargo",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Cargo-Mini-Map-Layout.webp",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Cargo"
+    },
+    "zones": [
+      "Contenedores centrales",
+      "Pasarela norte",
+      "Pasarela sur",
+      "Escaleras laterales"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/cargo",
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "cheshire-park",
+    "name": "Cheshire Park",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un jardín londinense se abre a una red de calles residenciales, comercios y un pub.",
+    "source": "https://blog.activision.com/call-of-duty/2020-06/Modern-Warfare-Tactical-Map-Intel-Cheshire-Park",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Cheshire-Park-Map-000-Base.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Cheshire Park"
+    },
+    "zones": [
+      "Jardín central",
+      "Cask & Dragon Pub",
+      "Fish & Chips Shop",
+      "Viviendas adosadas",
+      "Mercado"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-06/Modern-Warfare-Tactical-Map-Intel-Cheshire-Park",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Cheshire-Park-Map-004-HP-n-HQ.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Cheshire Park"
+        },
+        "points": [
+          "Corner Market (primera ubicación)",
+          "Cask & Dragon Pub",
+          "Fish & Chips Shop",
+          "Row Houses",
+          "Corner Market (segunda ubicación)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "docks",
+    "name": "Docks",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena junto al Támesis con dos edificios de ladrillo, un puente y un paso inferior.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/docks",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Docks-Mini-Map-Layout.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Plano táctico de Docks"
+    },
+    "zones": [
+      "Edificio 51",
+      "Edificio 52",
+      "Puente",
+      "Paso inferior"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "docks-winter",
+    "name": "Docks (invernal)",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Variante festiva de Docks. Comparte el puente, el paso inferior y los dos edificios del plano original.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Over-Winter",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Docks-Mini-Map-Layout.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Plano táctico de Docks (invernal)"
+    },
+    "zones": [
+      "Edificio 51",
+      "Edificio 52",
+      "Puente",
+      "Paso inferior"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/docks-winter",
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "drainage",
+    "name": "Drainage",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena de Tiroteo alrededor de un canal de drenaje, con accesos a ambos lados.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/drainage",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Drainage-Mini-Map-Layout.webp",
+      "width": 678,
+      "height": 860,
+      "alt": "Plano táctico de Drainage"
+    },
+    "zones": [
+      "Canal central",
+      "Accesos laterales"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "euphrates-bridge",
+    "name": "Euphrates Bridge",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un puente elevado conecta dos orillas con construcciones, autobuses y pasos inferiores.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/euphrates-bridge",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-EuphratesBridge-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Euphrates Bridge"
+    },
+    "zones": [
+      "Puente",
+      "Construcción",
+      "Autobuses",
+      "Chabolas",
+      "Recinto"
+    ],
+    "rotations": [
+      {
+        "source": "https://www.dexerto.com/call-of-duty/hardpoint-rotations-every-modern-warfare-map-1230688/",
+        "image": {
+          "url": "https://s3.us-east-1.amazonaws.com/dexerto-assets-production-cbbdf288/uploads/articles/euphrates-bridge-hardpoint-rotations-modern-warfare-maps-competitive-call-of-duty-cod.jpg",
+          "width": 811,
+          "height": 454,
+          "alt": "Rotación numerada de Punto caliente en Euphrates Bridge"
+        },
+        "points": [
+          "Underside",
+          "Construction",
+          "Buses",
+          "Shanty",
+          "Compound"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grazna-raid",
+    "name": "Grazna Raid",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un pueblo en ruinas alterna trincheras y calles abiertas con edificios de varios pisos.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/grazna-raid",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-GraznaRaid-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Grazna Raid"
+    },
+    "zones": [
+      "Trinchera",
+      "Hotel",
+      "Edificio azul",
+      "Garaje",
+      "Lavandería"
+    ],
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#GRAZNA-RAID",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220325.jpg",
+          "width": 949,
+          "height": 759,
+          "alt": "Rotación numerada de Punto caliente en Grazna Raid"
+        },
+        "points": [
+          "Trench",
+          "Hotel",
+          "Blue Building",
+          "Garage",
+          "Laundromat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gulag-showers",
+    "name": "Gulag Showers",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Duchas de prisión con separadores, pasillos estrechos y un corredor alrededor del centro.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/gulag-showers",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-GulagShowers-Mini-Map-Layout.webp",
+      "width": 999,
+      "height": 999,
+      "alt": "Plano táctico de Gulag Showers"
+    },
+    "zones": [
+      "Duchas",
+      "Centro",
+      "Pasillos laterales"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "gun-runner-night",
+    "name": "Gun Runner (nocturno)",
+    "modes": [
+      "standard",
+      "night"
+    ],
+    "description": "Variante nocturna del mapa de Realismo. El plano corresponde a la distribución compartida con la edición diurna.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/gun-runner-night",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-gun-runner/MW_GUNRUNNER_MAP.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Gun Runner (nocturno)"
+    },
+    "zones": [
+      "Driveway",
+      "Parking Lot",
+      "Shipping Warehouse",
+      "Loading Zone",
+      "Smokestack",
+      "Forest",
+      "Head Frame",
+      "Cargo Containers",
+      "Center Platform",
+      "Mine Entrance",
+      "Furnace",
+      "Boiler Room",
+      "Crawl Space",
+      "Office",
+      "Minecarts",
+      "Back Alley",
+      "Reservoir",
+      "Showers",
+      "Train Yard",
+      "Water Tower",
+      "Rooftop",
+      "Dumpsters",
+      "Munition Depot",
+      "Back Lot"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/feature/mw-map-gun-runner/MW_GUNRUNNER_ZONES.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Gun Runner (nocturno)"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#GUN-RUNNER",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220348.jpg",
+          "width": 949,
+          "height": 759,
+          "alt": "Rotación numerada de Punto caliente en Gun Runner (nocturno)"
+        },
+        "points": [
+          "Center Platform",
+          "Munition Depot",
+          "Mine Entrance",
+          "Cargo Containers",
+          "Shipping Warehouse"
+        ]
+      }
+    ],
+    "imageSource": "https://blog.activision.com/call-of-duty/2019-11/Modern-Warfare-Tactical-Map-Intel-Gun-Runner"
+  },
+  {
+    "id": "hackney-yard-night",
+    "name": "Hackney Yard (nocturno)",
+    "modes": [
+      "standard",
+      "night"
+    ],
+    "description": "Variante nocturna del mapa de Realismo. El plano corresponde a la distribución compartida con la edición diurna.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/hackney-yard-night",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Hackney_Normal.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Hackney Yard (nocturno)"
+    },
+    "zones": [
+      "Caravan",
+      "Yellow Building",
+      "Dock Building",
+      "Dock Yard",
+      "Phonebooth",
+      "Smokestack",
+      "Office",
+      "Roof Top",
+      "Cargo Land",
+      "Warehouse",
+      "Fork Lift",
+      "Red Truck",
+      "Road",
+      "Parking",
+      "Tire Shop",
+      "Yellow Truck",
+      "Abandoned Building"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/Hackney_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Hackney Yard (nocturno)"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#HACKNEY-YARD",
+        "points": [
+          "Warehouse",
+          "Tire Shop",
+          "Smokestack",
+          "Office",
+          "Dock Building"
+        ],
+        "markers": [
+          [
+            53.3,
+            63.7
+          ],
+          [
+            80.9,
+            46.3
+          ],
+          [
+            33.4,
+            51.1
+          ],
+          [
+            50.8,
+            27.8
+          ],
+          [
+            19.7,
+            38.5
+          ]
+        ]
+      }
+    ],
+    "imageSource": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Hackney-Yard"
+  },
+  {
+    "id": "hardhat",
+    "name": "Hardhat",
+    "modes": [
+      "standard"
+    ],
+    "description": "Una obra en construcción con tuberías de hormigón, andamios y un edificio central.",
+    "source": "https://blog.activision.com/call-of-duty/2020-05/Modern-Warfare-Tactical-Map-Intel-Hardhat",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hardhat-Map-Clean.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Hardhat"
+    },
+    "zones": [
+      "Offices – Coalition Spawn",
+      "Elevator Structure",
+      "Support Beams",
+      "Dumpsters",
+      "Scaffolds Building",
+      "Center Building",
+      "Bulldozer",
+      "Pipes",
+      "Concrete Formwork Building",
+      "SUV",
+      "Stairs Building",
+      "Cherry Picker",
+      "Containers Area – Allegiance Spawn"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hardhat-Map-Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Hardhat"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-05/Modern-Warfare-Tactical-Map-Intel-Hardhat",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hardhat-Map-HQ-HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Hardhat"
+        },
+        "points": [
+          "Center Building",
+          "Stairs Building",
+          "Scaffolds Building",
+          "Concrete Formwork Building",
+          "Containers Area"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hill",
+    "name": "Hill",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena al aire libre con una loma central y vegetación que separa los caminos laterales.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/hill",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Hill-Mini-Map-Layout.webp",
+      "width": 1000,
+      "height": 1000,
+      "alt": "Plano táctico de Hill"
+    },
+    "zones": [
+      "Loma central",
+      "Vegetación",
+      "Caminos laterales"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "hovec-sawmill",
+    "name": "Hovec Sawmill",
+    "modes": [
+      "standard"
+    ],
+    "description": "Aldea atravesada por un río, con un aserradero en llamas, un comedor y una zona de apicultura.",
+    "source": "https://blog.activision.com/call-of-duty/2020-04/Modern-Warfare-Tactical-Map-Intel-Hovec-Sawmill",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hovec-Sawmill-Map-Clean.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Hovec Sawmill"
+    },
+    "zones": [
+      "Back Spawn - Coalition",
+      "Butchers",
+      "Veggie Farm",
+      "Lower Trail",
+      "Main Road",
+      "Sawmill Porch",
+      "Sawmill",
+      "Upper Trail",
+      "Sawmill Entrance/Awning",
+      "Storage/Storage Awning",
+      "Main River",
+      "River Awning",
+      "Porch",
+      "Mess Hall",
+      "Mid Field",
+      "Beekeepers/Beekeepers Awning",
+      "Alley",
+      "Cemetery",
+      "Carpenters Yard",
+      "Carpenters Shack",
+      "Driveway",
+      "Ye Old Cemetery Road - Allegiance Spawn"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hovec-Sawmill-Map-Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Hovec Sawmill"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-04/Modern-Warfare-Tactical-Map-Intel-Hovec-Sawmill",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Hovec-Sawmill-Map-HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Hovec Sawmill"
+        },
+        "points": [
+          "Main River",
+          "Lower Trail",
+          "Beekeepers",
+          "Sawmill",
+          "Mess Hall",
+          "Mess Hall (segunda ubicación)",
+          "Alley",
+          "Porch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karst-river-quarry",
+    "name": "Karst River Quarry",
+    "modes": [
+      "ground"
+    ],
+    "description": "Cantera industrial de Guerra terrestre con instalaciones de procesamiento y zonas de carga.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/karst-river-quarry",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-KarstRiverQuarry-Mini-Map-Layout.webp",
+      "width": 2048,
+      "height": 2048,
+      "alt": "Plano táctico de Karst River Quarry"
+    },
+    "zones": [
+      "Cantera",
+      "Instalaciones industriales",
+      "Zonas de carga"
+    ],
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "khandor-hideout",
+    "name": "Khandor Hideout",
+    "modes": [
+      "standard"
+    ],
+    "description": "Barrio de Urzikstan con un laboratorio central rodeado por un mercado, viviendas y un campo.",
+    "source": "https://blog.activision.com/call-of-duty/2020-03/Modern-Warfare-Tactical-Map-Intel-Khandor-Hideout",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_Hideout_Map_Base.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Khandor Hideout"
+    },
+    "zones": [
+      "Arch - Coalition Spawn",
+      "Backlot",
+      "Residence",
+      "Garage",
+      "Delivery",
+      "Market",
+      "Armor",
+      "Lab",
+      "Field",
+      "Recycle",
+      "Lookout",
+      "Radio",
+      "Security - Allegiance Spawn"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_Hideout_Map_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Khandor Hideout"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-03/Modern-Warfare-Tactical-Map-Intel-Khandor-Hideout",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_Hideout_Map_HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Khandor Hideout"
+        },
+        "points": [
+          "Lab",
+          "Residence",
+          "Lookout",
+          "Garage",
+          "Field"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "killhouse",
+    "name": "Killhouse",
+    "modes": [
+      "standard"
+    ],
+    "description": "Campo de entrenamiento compacto dentro de un almacén, recuperado de Call of Duty 4.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/killhouse",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Killhouse-Mini-Map-Layout.webp",
+      "width": 678,
+      "height": 860,
+      "alt": "Plano táctico de Killhouse"
+    },
+    "zones": [
+      "Junkyard",
+      "Alpha Compound",
+      "FOB",
+      "Containers",
+      "Bravo Compound"
+    ],
+    "rotations": [
+      {
+        "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/killhouse",
+        "points": [
+          "Junkyard",
+          "Alpha Compound",
+          "Fob",
+          "Containers",
+          "Bravo Compound"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "king",
+    "name": "King",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Almacén de entrenamiento con una plataforma central de madera, escaleras y contenedores laterales.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/king",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-King-Mini-Map-Layout.webp",
+      "width": 999,
+      "height": 999,
+      "alt": "Plano táctico de King"
+    },
+    "zones": [
+      "Plataforma central",
+      "Escaleras",
+      "Contenedores laterales",
+      "Túneles"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "krovnik-farmland",
+    "name": "Krovnik Farmland",
+    "modes": [
+      "ground"
+    ],
+    "description": "Campos y caseríos de Verdansk, con graneros, silos y molinos repartidos por el terreno.",
+    "source": "https://blog.activision.com/call-of-duty/2019-11/Modern-Warfare-Tactical-Map-Intel-Krovnik-Farmland",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_FARMS_OVERVIEW.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Krovnik Farmland"
+    },
+    "zones": [
+      "Lumber Mill",
+      "Stores",
+      "Pastures",
+      "Windmills",
+      "Silos",
+      "Crossroads",
+      "Orchard",
+      "Central Barn",
+      "Crops",
+      "Launchers",
+      "Homesteads",
+      "Hills",
+      "Hay Storage",
+      "Cattle Farms",
+      "Southern Farms"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_FARMS_ZONES.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Krovnik Farmland"
+    },
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "livestock",
+    "name": "Livestock",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena rural alrededor de un granero de dos niveles, con pacas de heno y maquinaria en el exterior.",
+    "source": "https://blog.activision.com/call-of-duty/2020-08/This-Week-in-Call-of-Duty-August-17/",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Livestock-Mini-Map-Layout.webp",
+      "width": 785,
+      "height": 857,
+      "alt": "Plano táctico de Livestock"
+    },
+    "zones": [
+      "Granero",
+      "Pacas de heno",
+      "Patio",
+      "Maquinaria agrícola"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/livestock",
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#LIVESTOCK202085",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200808/20200808011302.jpg",
+          "width": 355,
+          "height": 416,
+          "alt": "Rotación numerada de Punto caliente en Livestock"
+        },
+        "points": [
+          "Granero",
+          "Campo",
+          "Camino",
+          "Establo",
+          "Camión"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mialstor-tank-factory",
+    "name": "Mialstor Tank Factory",
+    "modes": [
+      "standard"
+    ],
+    "description": "Una fábrica de tanques y un taller articulan dos versiones del mapa para salas de 6v6 y 10v10.",
+    "source": "https://blog.activision.com/call-of-duty/2020-09/Call-of-Duty-Modern-Warfare-and-Warzone-Season-Six-Roadmap-and-Multiplayer-Map-Preview",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-MialstorTankFactory-Mini-Map-Layout-1.webp",
+      "width": 1022,
+      "height": 1022,
+      "alt": "Plano táctico de Mialstor Tank Factory"
+    },
+    "zones": [
+      "Fábrica de tanques",
+      "Taller",
+      "Puente elevado",
+      "Vías",
+      "Zona residencial"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/mialstor-tank-factory",
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#MIALSTOR-TANK-FACTORY-6V62020929",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20201001/20201001135931.jpg",
+          "width": 640,
+          "height": 732,
+          "alt": "Rotación numerada de Punto caliente en Mialstor Tank Factory"
+        },
+        "points": [
+          "Bridge",
+          "Train Tracks",
+          "Containers",
+          "Tank Factory",
+          "Tank Graveyard"
+        ],
+        "title": "Rotación 6v6"
+      },
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#MIALSTOR-TANK-FACTORY-10V102020929",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20201001/20201001135950.jpg",
+          "width": 1024,
+          "height": 708,
+          "alt": "Rotación numerada de Punto caliente en Mialstor Tank Factory"
+        },
+        "points": [
+          "Puente",
+          "Edificio abandonado",
+          "Almacén",
+          "Fábrica de tanques",
+          "Apartamentos"
+        ],
+        "title": "Rotación 10v10"
+      }
+    ],
+    "alternateLayout": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-MialstorTankFactory-Mini-Map-Layout-2.webp",
+      "width": 1022,
+      "height": 1022,
+      "alt": "Plano alternativo de Mialstor Tank Factory"
+    }
+  },
+  {
+    "id": "petrov-oil-rig",
+    "name": "Petrov Oil Rig",
+    "modes": [
+      "standard"
+    ],
+    "description": "Plataforma petrolera con un puente central que une el helipuerto y la estación de botes salvavidas.",
+    "source": "https://blog.activision.com/call-of-duty/2020-08/Modern-Warfare-Map-Petrov-Oil-Rig",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Petrov-Oil-Rig-Map-001.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Petrov Oil Rig"
+    },
+    "zones": [
+      "Puente central",
+      "Perforadora",
+      "Depósito de combustible",
+      "Helipuerto",
+      "Punto de reunión"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-08/Modern-Warfare-Map-Petrov-Oil-Rig",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Petrov-Oil-Rig-Map-005-HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Petrov Oil Rig"
+        },
+        "points": [
+          "Bridge",
+          "Drill",
+          "Fuel",
+          "Helipad",
+          "Muster"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "piccadilly",
+    "name": "Piccadilly",
+    "modes": [
+      "standard"
+    ],
+    "description": "Plaza londinense rodeada de comercios, con autobuses entre los cruces principales.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/piccadilly",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Piccadilly-Mini-Map-Layout.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Plano táctico de Piccadilly"
+    },
+    "zones": [
+      "Autobuses",
+      "The Winstonian",
+      "Salón recreativo",
+      "Biblioteca",
+      "Cork & Glass"
+    ],
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#PICCADILLY",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220542.jpg",
+          "width": 869,
+          "height": 934,
+          "alt": "Rotación numerada de Punto caliente en Piccadilly"
+        },
+        "points": [
+          "Buses",
+          "Winstonian",
+          "Arcade",
+          "Library",
+          "Cork & Glass"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pine",
+    "name": "Pine",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Campo de entrenamiento boscoso con una posición elevada y recorridos a ambos lados del claro.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/pine",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Pine-Mini-Map-Layout.webp",
+      "width": 999,
+      "height": 999,
+      "alt": "Plano táctico de Pine"
+    },
+    "zones": [
+      "Campo de tiro",
+      "Entrada del búnker",
+      "Claro central",
+      "Puesto elevado"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "port-of-verdansk",
+    "name": "Port of Verdansk",
+    "modes": [
+      "ground"
+    ],
+    "description": "Puerto de carga con grúas, contenedores, almacenes y un complejo de oficinas.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/port-of-verdansk",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-PortOfVerdansk-Mini-Map-Layout.webp",
+      "width": 2048,
+      "height": 2048,
+      "alt": "Plano táctico de Port of Verdansk"
+    },
+    "zones": [
+      "Grúas",
+      "Patios de contenedores",
+      "Almacenes",
+      "Complejo de Vacant"
+    ],
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "rammaza",
+    "name": "Rammaza",
+    "modes": [
+      "standard"
+    ],
+    "description": "Barrio de Urzikstan con un mercado, puentes y azoteas que cruzan varias calles.",
+    "source": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Rammaza",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rammaza_Overview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Rammaza"
+    },
+    "zones": [
+      "Road East",
+      "Barber Shop",
+      "Market",
+      "Soap Shop",
+      "Café",
+      "Market Rooftops",
+      "Rug Shop",
+      "Bridge",
+      "Construction",
+      "Road West",
+      "Electronics Shop",
+      "Back Alley",
+      "Gun Shop",
+      "Ruins"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Rammaza",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rammaza_HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Rammaza"
+        },
+        "points": [
+          "Bridge",
+          "Electronic Shop",
+          "Barber Shop",
+          "Construction",
+          "Ruins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rammaza-night",
+    "name": "Rammaza (nocturno)",
+    "modes": [
+      "standard",
+      "night"
+    ],
+    "description": "Variante nocturna del mapa de Realismo. El plano corresponde a la distribución compartida con la edición diurna.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/rammaza-night",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rammaza_Overview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Rammaza (nocturno)"
+    },
+    "zones": [
+      "Road East",
+      "Barber Shop",
+      "Market",
+      "Soap Shop",
+      "Café",
+      "Market Rooftops",
+      "Rug Shop",
+      "Bridge",
+      "Construction",
+      "Road West",
+      "Electronics Shop",
+      "Back Alley",
+      "Gun Shop",
+      "Ruins"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Rammaza",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rammaza_HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Rammaza (nocturno)"
+        },
+        "points": [
+          "Bridge",
+          "Electronic Shop",
+          "Barber Shop",
+          "Construction",
+          "Ruins"
+        ]
+      }
+    ],
+    "imageSource": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-Rammaza"
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "modes": [
+      "standard",
+      "gunfight"
+    ],
+    "description": "Patio petrolero en el desierto, con una torre central rodeada de tuberías, contenedores y generadores.",
+    "source": "https://blog.activision.com/call-of-duty/2020-02/Modern-Warfare-Tactical-Map-Intel-Rust",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rust_Map_Overview_Overview_Final.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Rust"
+    },
+    "zones": [
+      "Front Gate",
+      "Pipeline",
+      "Oil Derrick",
+      "Blue Containers",
+      "Loading Dock",
+      "Generators",
+      "Tower",
+      "Control Room",
+      "Maintenance",
+      "Fuel Depot",
+      "Red Containers",
+      "Comms Station"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rust_Map_Overview_Zones_Final.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Rust"
+    },
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-02/Modern-Warfare-Tactical-Map-Intel-Rust",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Rust_Map_Overview_HP_Final.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Rust"
+        },
+        "points": [
+          "Maintenance",
+          "Oil Derrick",
+          "Generators",
+          "Front Gate",
+          "Generators (segunda ubicación)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrapyard",
+    "name": "Scrapyard",
+    "modes": [
+      "standard"
+    ],
+    "description": "Fuselajes desmontados y hangares rodean el centro de este desguace de aviones.",
+    "source": "https://blog.activision.com/call-of-duty/2020-06/Modern-Warfare-Tactical-Map-Intel-Scrapyard",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Scrapyard-Map-Original.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Scrapyard"
+    },
+    "zones": [
+      "Centro",
+      "Almacén rojo",
+      "Carretilla elevadora",
+      "Almacenamiento",
+      "Almacén verde"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-06/Modern-Warfare-Tactical-Map-Intel-Scrapyard",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB-MW-Scrapyard-Map-Hardpoint.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Scrapyard"
+        },
+        "points": [
+          "Center",
+          "Red Warehouse",
+          "Forklift",
+          "Storage",
+          "Green Warehouse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "speedball",
+    "name": "Speedball",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Campo de tiro con barricadas de madera, muros de hormigón, contenedores y pilas de neumáticos.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/speedball",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Speedball-Mini-Map-Layout.webp",
+      "width": 999,
+      "height": 999,
+      "alt": "Plano táctico de Speedball"
+    },
+    "zones": [
+      "Barricadas",
+      "Contenedores",
+      "Torres bajas",
+      "Paso central"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "st-petrograd",
+    "name": "St. Petrograd",
+    "modes": [
+      "standard"
+    ],
+    "description": "Barrio urbano entre un canal y las vías del tranvía, con comercios y viviendas en medio.",
+    "source": "https://blog.activision.com/call-of-duty/2020-01/Modern-Warfare-Tactical-Map-Intel-St-Petrograd",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Petrograd_Map_Overview_Final.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de St. Petrograd"
+    },
+    "zones": [
+      "Tracks",
+      "Street Market",
+      "Office",
+      "Flower Shop",
+      "Hazmat Street",
+      "Hazmat Building",
+      "Market",
+      "Lion Statue",
+      "Restaurant",
+      "Canal Street",
+      "Courtyard",
+      "Tram Station",
+      "Café Street",
+      "Café",
+      "Hotel Kitchen",
+      "Hotel",
+      "Back Alley",
+      "Bar",
+      "Pool Hall",
+      "Bar Street",
+      "Shipping Area",
+      "Apartments"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/AGB_Petrograd_Map_Zones_Final.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de St. Petrograd"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#STPETROGRAD",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220723.jpg",
+          "width": 989,
+          "height": 548,
+          "alt": "Rotación numerada de Punto caliente en St. Petrograd"
+        },
+        "points": [
+          "Shipping Area",
+          "Café",
+          "Hazmat Building",
+          "Pool Hall",
+          "Restaurant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stack",
+    "name": "Stack",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Campo de entrenamiento desértico con dos balcones y una plataforma elevada en el centro.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/stack",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Stack-Mini-Map-Layout.webp",
+      "width": 999,
+      "height": 999,
+      "alt": "Plano táctico de Stack"
+    },
+    "zones": [
+      "Balcones",
+      "Rampas",
+      "Plataforma central",
+      "Contenedor abierto"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "stadium",
+    "name": "Stadium",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Arena de Tiroteo dentro del estadio de Verdansk, con el terreno de juego como zona central.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/stadium",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Stadium-Mini-Map-Layout.webp",
+      "width": 745,
+      "height": 820,
+      "alt": "Plano táctico de Stadium"
+    },
+    "zones": [
+      "Terreno de juego",
+      "Coberturas centrales",
+      "Laterales"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "station",
+    "name": "Station",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Estación rural de Kastovia con vías abiertas, vagones abandonados y un edificio de pasajeros.",
+    "source": "https://blog.activision.com/call-of-duty/2020-09/Call-of-Duty-Modern-Warfare-and-Warzone-Season-Six-Roadmap-and-Multiplayer-Map-Preview",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Station-Mini-Map-Layout.webp",
+      "width": 899,
+      "height": 566,
+      "alt": "Plano táctico de Station"
+    },
+    "zones": [
+      "Vías",
+      "Vagones de carga",
+      "Estación"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/station",
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "suldal-harbor",
+    "name": "Suldal Harbor",
+    "modes": [
+      "standard"
+    ],
+    "description": "Puerto con muelles, almacenes y callejones que conectan el interior con los patios de carga.",
+    "source": "https://blog.activision.com/call-of-duty/2020-08/Modern-Warfare-Tactical-Map-Intel-Suldal-Harbor",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Suldal-Harbor-Map-Overview.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Suldal Harbor"
+    },
+    "zones": [
+      "Callejón",
+      "Almacén",
+      "Zona de almacenamiento",
+      "Patio",
+      "Contenedores"
+    ],
+    "rotations": [
+      {
+        "source": "https://blog.activision.com/call-of-duty/2020-08/Modern-Warfare-Tactical-Map-Intel-Suldal-Harbor",
+        "image": {
+          "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW-Suldal-Harbor-Map-HP.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Rotación numerada de Punto caliente en Suldal Harbor"
+        },
+        "points": [
+          "Alley",
+          "Warehouse",
+          "Storage",
+          "Courtyard",
+          "Containers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "backlot",
+    "name": "Talsik Backlot",
+    "modes": [
+      "standard"
+    ],
+    "description": "Un barrio desértico gira en torno a una obra, con accesos desde las calles y los edificios.",
+    "source": "https://blog.activision.com/call-of-duty/2020-04/Modern-Warfare-Tactical-Map-Intel-Talsik-Backlot",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_Backlot_Map_Clean.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Plano táctico de Talsik Backlot"
+    },
+    "zones": [
+      "West Street – Allegiance Spawn",
+      "Back Alley",
+      "Garage",
+      "Laundromat",
+      "Gas Station",
+      "Parking Lot",
+      "Bike Shop",
+      "Main Street",
+      "Destroyed Building",
+      "Center",
+      "Tin Building",
+      "Market",
+      "Crawl Space",
+      "Construction Site",
+      "Workshop",
+      "Construction Building",
+      "East Street – Coalition Spawn",
+      "Tank",
+      "Taxi Building",
+      "Passage"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/MW_Backlot_Map_Zones.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Zonas numeradas de Talsik Backlot"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#TALSIK-BACKLOT",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220749.jpg",
+          "width": 883,
+          "height": 580,
+          "alt": "Rotación numerada de Punto caliente en Talsik Backlot"
+        },
+        "points": [
+          "Center",
+          "Laundromat",
+          "Taxi Building (planta baja)",
+          "Construction Building (planta baja)",
+          "Destroyed Building",
+          "Parking Lot",
+          "Construction Building (planta alta)",
+          "Market",
+          "Taxi Building (planta alta)",
+          "Construction Site",
+          "East Street",
+          "Gas Station",
+          "Bike Shop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tavorsk-district",
+    "name": "Tavorsk District",
+    "modes": [
+      "ground"
+    ],
+    "description": "Distrito urbano de Verdansk con avenidas anchas y edificios de numerosas plantas.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/tavorsk-district",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-TavorskDistrict-Mini-Map-Layout.webp",
+      "width": 2048,
+      "height": 2048,
+      "alt": "Plano táctico de Tavorsk District"
+    },
+    "zones": [
+      "Azoteas",
+      "Avenidas",
+      "Edificios de oficinas"
+    ],
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "trench",
+    "name": "Trench",
+    "modes": [
+      "gunfight"
+    ],
+    "description": "Red compacta de trincheras al lado de un búnker, con cruces exteriores sobre las zanjas.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/trench",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Trench-Mini-Map-Layout.webp",
+      "width": 1022,
+      "height": 1022,
+      "alt": "Plano táctico de Trench"
+    },
+    "zones": [
+      "Trincheras",
+      "Búnker",
+      "Paso de superficie"
+    ],
+    "hardpointNote": "Este mapa se diseñó para Tiroteo. No consta una rotación de Punto caliente en las fuentes consultadas."
+  },
+  {
+    "id": "vacant",
+    "name": "Vacant",
+    "modes": [
+      "standard"
+    ],
+    "description": "Oficinas abandonadas y almacenes con un patio exterior de contenedores.",
+    "source": "https://blog.activision.com/call-of-duty/2019-12/Modern-Warfare-Tactical-Map-Intel-Vacant",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/000_Vacant_Map.jpg",
+      "width": 1920,
+      "height": 1024,
+      "alt": "Plano táctico de Vacant"
+    },
+    "zones": [
+      "Shipping Containers",
+      "Electric Substation",
+      "Alley",
+      "Back Entrance",
+      "Parking Lot",
+      "Loading Dock",
+      "Maintenance",
+      "Offices",
+      "Locker Room",
+      "Hallway",
+      "Atrium",
+      "Bathroom",
+      "Storage",
+      "Quarantine",
+      "South Corridor",
+      "Shipping & Receiving"
+    ],
+    "zonesImage": {
+      "url": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/callofduty/body/000_Vacant_Zones.jpg",
+      "width": 1920,
+      "height": 1024,
+      "alt": "Zonas numeradas de Vacant"
+    },
+    "rotations": [
+      {
+        "source": "https://aqm.hatenablog.jp/entry/2020/04/29/000100#VACANT",
+        "image": {
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AQM/20200428/20200428220812.jpg",
+          "width": 689,
+          "height": 815,
+          "alt": "Rotación numerada de Punto caliente en Vacant"
+        },
+        "points": [
+          "Storage",
+          "Offices",
+          "Cargo Containers",
+          "Shipping & Receiving",
+          "Electric Substation",
+          "Atrium"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verdansk-intl-airport",
+    "name": "Verdansk Intl. Airport",
+    "modes": [
+      "ground"
+    ],
+    "description": "Mapa de Guerra terrestre que enlaza la pista, el aeródromo y la terminal de Verdansk.",
+    "source": "https://blog.activision.com/uk/en/call-of-duty/2020-08/Call-of-Duty-Modern-Warfare-Season-Five-expands-Warzone",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Verdanks-Intl-Airport-Mini-Map-Layout.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Plano táctico de Verdansk Intl. Airport"
+    },
+    "zones": [
+      "Aeródromo",
+      "Terminal",
+      "Recogida de equipajes"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/verdansk-intl-airport",
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "verdansk-riverside",
+    "name": "Verdansk Riverside",
+    "modes": [
+      "ground"
+    ],
+    "description": "Suburbio junto al río Gora, con casas bajas, una escuela y un área en construcción.",
+    "source": "https://blog.activision.com/call-of-duty/2020-09/Call-of-Duty-Modern-Warfare-and-Warzone-Season-Six-Roadmap-and-Multiplayer-Map-Preview",
+    "sourceName": "Activision",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-Verdansk-Riverside-Mini-Map-Layout.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Plano táctico de Verdansk Riverside"
+    },
+    "zones": [
+      "Río Gora",
+      "Escuela",
+      "Farmacia",
+      "Zona de obras"
+    ],
+    "imageSource": "https://www.gamesatlas.com/cod-modern-warfare/maps/verdansk-riverside",
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  },
+  {
+    "id": "zhokov-boneyard",
+    "name": "Zhokov Boneyard",
+    "modes": [
+      "ground"
+    ],
+    "description": "Un cementerio de aviones con fuselajes, hangares y superficies abiertas de gran extensión.",
+    "source": "https://www.gamesatlas.com/cod-modern-warfare/maps/zhokov-boneyard",
+    "sourceName": "GamesAtlas",
+    "tacticalImage": {
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_cod-modern-warfare_maps_COD-ModernWarfare-ZokhovBoneyard-Mini-Map-Layout.webp",
+      "width": 2048,
+      "height": 2048,
+      "alt": "Plano táctico de Zhokov Boneyard"
+    },
+    "zones": [
+      "Fuselajes",
+      "Hangares",
+      "Zona de desguace"
+    ],
+    "hardpointNote": "Esta ficha está dedicada a Guerra terrestre. Sus objetivos son las banderas de ese modo."
+  }
+]

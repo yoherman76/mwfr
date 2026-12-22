@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Enciclopedia de armas, clases, ventajas y mapas de Modern Warfare (2019).">
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%emblema.svg">
+    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
+    <link rel="stylesheet" href="/src/styles.css">
+    <title>Archivo MW19 — Modern Warfare (2019)</title>
+  </head>
+  <body data-page="inicio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header id="inicio" class="opening" aria-label="Archivo de Modern Warfare (2019)">
+      <canvas id="pixel-field" aria-hidden="true"></canvas>
+      <a class="opening-emblem" href="#contenido" aria-label="Explorar Archivo MW19">
+        <img src="%BASE_URL%emblema.svg" width="284" height="268" alt="" fetchpriority="high">
+      </a>
+    </header>
+
+    <main id="contenido" tabindex="-1" class="overview frame">
+      <header class="intro">
+        <div>
+          <p class="intro-game">Modern Warfare (2019)</p>
+          <h1 class="display">El arsenal.</h1>
+        </div>
+        <p>Una enciclopedia del multijugador. Encuentra las estadísticas del juego, las clases y los escenarios en un mismo archivo.</p>
+      </header>
+
+      <div class="overview-links" aria-label="Secciones del archivo">
+        <a href="%BASE_URL%arsenal/">
+          <h2>Arsenal</h2>
+          <p>63 armas y seis estadísticas base para comparar.</p>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="%BASE_URL%clases/">
+          <h2>Clases</h2>
+          <p>Configuraciones del Armero para distintos estilos de juego.</p>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="%BASE_URL%ventajas/">
+          <h2>Ventajas</h2>
+          <p>Combinaciones de tres ventajas para cada rol.</p>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="%BASE_URL%mapas/">
+          <h2>Mapas</h2>
+          <p>Planos tácticos originales y zonas del multijugador.</p>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </main>
+    <nav class="rail" aria-label="Navegación principal" hidden></nav>
+    <script type="module" src="/src/home.js"></script>
+  </body>
+</html>

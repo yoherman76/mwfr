@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Planos tácticos originales de Activision, puntos de interés y rotaciones de Punto caliente de Modern Warfare (2019).">
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%emblema.svg">
+    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
+    <link rel="stylesheet" href="/src/styles.css">
+    <title>Mapas — Archivo MW19</title>
+  </head>
+  <body data-page="mapas">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <main id="contenido" tabindex="-1" class="frame guide maps-guide">
+      <header class="guide-header">
+        <h1 class="display">Mapas</h1>
+        <p>Explora el multijugador, Tiroteo y Guerra terrestre de Modern Warfare (2019).</p>
+      </header>
+      <div class="map-filters">
+        <label class="search">
+          <span class="visually-hidden">Buscar un mapa</span>
+          <input id="map-search" type="search" placeholder="Buscar un mapa" autocomplete="off">
+        </label>
+        <label class="sort">
+          <span class="visually-hidden">Filtrar por modo</span>
+          <select id="map-mode">
+            <option value="">Todos los modos</option>
+            <option value="standard">Multijugador</option>
+            <option value="gunfight">Tiroteo</option>
+            <option value="ground">Guerra terrestre</option>
+            <option value="night">Nocturnos</option>
+          </select>
+        </label>
+        <p id="map-count" role="status"></p>
+      </div>
+      <nav id="map-directory" class="map-directory" aria-label="Índice de mapas"></nav>
+      <div id="map-list" class="map-list"></div>
+    </main>
+    <nav class="rail" aria-label="Navegación principal"></nav>
+    <script type="module" src="/src/maps.js"></script>
+  </body>
+</html>

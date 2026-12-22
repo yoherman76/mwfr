@@ -1,0 +1,1312 @@
+{
+  "1911": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/1911-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "magazine",
+        "15 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ]
+    ]
+  },
+  "357": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/0357-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        ".357 Long"
+      ],
+      [
+        "magazine",
+        "Snake Shot"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Akimbo"
+      ]
+    ]
+  },
+  "50-gs": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/50-gs-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "magazine",
+        "13 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Akimbo"
+      ]
+    ]
+  },
+  "725": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/725-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Choke"
+      ],
+      [
+        "barrel",
+        "Tempus 32\" Competition"
+      ],
+      [
+        "stock",
+        "Sawed-off Stock"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "ak-47": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/ak-47-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Compensator"
+      ],
+      [
+        "underbarrel",
+        "Merc Foregrip"
+      ],
+      [
+        "optic",
+        "Monocle Reflex Sight"
+      ],
+      [
+        "stock",
+        "Skeleton Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "an-94": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/an-94-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "stock",
+        "VLK PX-9 Pero"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "as-val": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/as-val-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "VLK 200mm Osa"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "Stovl 6P30 Skelet"
+      ],
+      [
+        "magazine",
+        "30 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Rubberized Grip Tape"
+      ]
+    ]
+  },
+  "aug": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/aug-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "407mm Lightweight"
+      ],
+      [
+        "optic",
+        "Solozero Optics Mini Reflex"
+      ],
+      [
+        "magazine",
+        "32 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "ax-50": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/ax-50-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "17.0\" Factory Barrel"
+      ],
+      [
+        "stock",
+        "Singuard Arms Assassin"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "cr-56-amax": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/cr-56-amax-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "stock",
+        "Cr-56 Exo"
+      ],
+      [
+        "rearGrip",
+        "XRK CR-56 Stippled Wrap"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "crossbow": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/crossbow-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "16-Strand Cable"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "cx-9": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/cx-9-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "Cx-38S"
+      ],
+      [
+        "stock",
+        "Cx-Fa"
+      ],
+      [
+        "magazine",
+        "30 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "CX-9 Tac Grip"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "dragunov": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/dragunov-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Compensator"
+      ],
+      [
+        "barrel",
+        "660mm Extended Barrel"
+      ],
+      [
+        "optic",
+        "VLK 3.0x Optic"
+      ],
+      [
+        "stock",
+        "FTAC Stalker-Scout"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ]
+    ]
+  },
+  "ebr-14": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/ebr-14-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Lightweight Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "stock",
+        "FSS Raider Chassis Elite"
+      ],
+      [
+        "perk",
+        "Sleight Of Hand"
+      ]
+    ]
+  },
+  "fal": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/fal-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Muzzle Brake"
+      ],
+      [
+        "barrel",
+        "XRK Marksman"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "fennec": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/fennec-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "ZLR Sabre"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "No Stock"
+      ],
+      [
+        "magazine",
+        "40 Round Drum Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "finn-lmg": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/finn-lmg-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "barrel",
+        "XRK Pro Twist Adverse"
+      ],
+      [
+        "stock",
+        "XRK ChainSAW"
+      ],
+      [
+        "magazine",
+        "5.56 NATO 100-Round Belts"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "fn-scar-17": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/fn-scar-17-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Compensator"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "magazine",
+        "25 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "fr-5-56": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/fr-556-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Muzzle Brake"
+      ],
+      [
+        "barrel",
+        "FR 24.4\" Sniper"
+      ],
+      [
+        "underbarrel",
+        "Ranger Foregrip"
+      ],
+      [
+        "stock",
+        "FSS Tac-Wrap"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "grau-5-56": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/grau-556-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "Tempus 26.4\" Archangel"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "rearGrip",
+        "XRK Void II"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ]
+    ]
+  },
+  "hdr": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/hdr-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "optic",
+        "Variable Zoom Scope"
+      ],
+      [
+        "stock",
+        "FTAC Stalker-Scout"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "holger-26": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/holger-26-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "iso-apc9": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/iso-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "FSS Nightshade"
+      ],
+      [
+        "stock",
+        "FTAC Vagrant"
+      ],
+      [
+        "magazine",
+        "30 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "FTAC Elite ISO Grip"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "jak-12": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/jak-12-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "FORGE TAC Marauder"
+      ],
+      [
+        "barrel",
+        "ZLR J-3600 Torrent"
+      ],
+      [
+        "magazine",
+        "8-R Dragon's Breath"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ]
+    ]
+  },
+  "kar98k": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/kar98k-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "optic",
+        "Sniper Scope"
+      ],
+      [
+        "stock",
+        "FTAC Sport Comb"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "kilo-141": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/kilo-141-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "Singuard Arms 16.6\" SOC"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "m13": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/m13-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "Tempus Marksman"
+      ],
+      [
+        "stock",
+        "M13 Skeleton Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "m19": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/m19-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "magazine",
+        "21 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "m4a1": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/m4a1-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "barrel",
+        "Corvus Custom Marksman"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "Forge Tac Cqs"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "m91": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/m91-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "stock",
+        "XRK Striker"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "mg34": {
+    "source": "https://kavogaming.com/mg34-best-class-setups-attachments-modern-warfare/",
+    "attachments": [
+      [
+        "barrel",
+        "FSS Stubby"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "stock",
+        "No Stock"
+      ],
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "mk2-carbine": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/mk2-carbine-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "FSS 24.0\" Factory"
+      ],
+      [
+        "optic",
+        "Viper Reflex Sight"
+      ],
+      [
+        "stock",
+        "FSS MK2 Sport Comb"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ]
+    ]
+  },
+  "mk9-bruen": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/bruen-mk9-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "magazine",
+        "60 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "model-680": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/model-680-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "FORGE TAC Marauder"
+      ],
+      [
+        "barrel",
+        "XRK 30.0\" Sport"
+      ],
+      [
+        "stock",
+        "No Stock"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "mp5": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/mp5-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "Monolithic Integral Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Merc Foregrip"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "mp7": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/mp7-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "barrel",
+        "FSS Strike"
+      ],
+      [
+        "underbarrel",
+        "Merc Foregrip"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "oden": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/oden-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Colossus Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "FTAC XL Elite Comb"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "origin-12-shotgun": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/origin-12-shotgun-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Choke"
+      ],
+      [
+        "barrel",
+        "FORGE TAC Impaler"
+      ],
+      [
+        "stock",
+        "No Stock"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "p90": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/p90-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "FORGE TAC Retribution"
+      ],
+      [
+        "stock",
+        "Fly Strap"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "pkm": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/pkm-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "stock",
+        "FSS Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "pp19-bizon": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/pp19-bizon-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "8.7\" Steel"
+      ],
+      [
+        "stock",
+        "Corvus Skeleton Stock"
+      ],
+      [
+        "rearGrip",
+        "Rubberized Grip Tape"
+      ],
+      [
+        "laser",
+        "1mW Laser"
+      ]
+    ]
+  },
+  "r9-0-shotgun": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/r9-0-shotgun-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Choke"
+      ],
+      [
+        "barrel",
+        "FORGE TAC Sentry"
+      ],
+      [
+        "magazine",
+        "Dragon'S Breath Rounds"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ]
+    ]
+  },
+  "raal-mg": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/raal-mg-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "underbarrel",
+        "FFS Oblique"
+      ],
+      [
+        "stock",
+        "FTAC Elevate"
+      ],
+      [
+        "magazine",
+        "50 Round Belts"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "ram-7": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/ram-7-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "FORGE TAC Eclipse"
+      ],
+      [
+        "underbarrel",
+        "Operator Foregrip"
+      ],
+      [
+        "stock",
+        "XRK Close Quarters Stock"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "renetti": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/renetti-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "Mk3 Burst Mod"
+      ],
+      [
+        "magazine",
+        "27 Round Mags"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ],
+      [
+        "perk",
+        "Akimbo"
+      ]
+    ]
+  },
+  "rytec-amr": {
+    "source": "https://blog.activision.com/uk/en/call-of-duty/2020-07/Modern-Warfare-Weapon-Detail-Rytec-AMR",
+    "attachments": [
+      [
+        "barrel",
+        "FTAC 448mm Dictator"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "optic",
+        "VLK 3.0x Optic"
+      ],
+      [
+        "stock",
+        "STOVL Tac-Wrap"
+      ],
+      [
+        "magazine",
+        "25x59mm Explosive 5-R Mag"
+      ]
+    ]
+  },
+  "sa87": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/sa87-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "stock",
+        "FORGE TAC CQB Comb"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ]
+    ]
+  },
+  "sks": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/sks-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "underbarrel",
+        "Commando Foregrip"
+      ],
+      [
+        "optic",
+        "Viper Reflex Sight"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ],
+      [
+        "perk",
+        "Sleight of Hand"
+      ]
+    ]
+  },
+  "sp-r-208": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/sp-r-208-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "barrel",
+        "ZLR Asp"
+      ],
+      [
+        "optic",
+        "Solozero SP-R 28mm"
+      ],
+      [
+        "stock",
+        "XRK SP-TAC 208 Ultimate"
+      ],
+      [
+        "laser",
+        "Tac Laser"
+      ]
+    ]
+  },
+  "striker-45": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/striker-45-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "barrel",
+        "400mm Stainless Steel"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "stock",
+        "XRK Gen III Survivalist Series"
+      ],
+      [
+        "rearGrip",
+        "Ftac G-5 Exo"
+      ]
+    ]
+  },
+  "sykov": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/sykov-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "barrel",
+        "Sorokin 140mm Auto"
+      ],
+      [
+        "stock",
+        "PP-Skelet"
+      ],
+      [
+        "magazine",
+        "80 Round Drums"
+      ],
+      [
+        "rearGrip",
+        "VLK Prizrak"
+      ]
+    ]
+  },
+  "uzi": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/uzi-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Tactical Suppressor"
+      ],
+      [
+        "barrel",
+        "FSS Carbine Pro"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "magazine",
+        ".41 AE 32-Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  },
+  "vlk-rogue": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/vlk-rogue-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "FORGE TAC Marauder"
+      ],
+      [
+        "barrel",
+        "VLK Czar"
+      ],
+      [
+        "stock",
+        "No Stock"
+      ],
+      [
+        "magazine",
+        "8-R Dragon's Breath"
+      ],
+      [
+        "laser",
+        "5mW Laser"
+      ]
+    ]
+  },
+  "x16": {
+    "source": "https://www.oghub.fr/en/game/call-of-duty/mw2019/metas/x16-mw2019?mode=mw2019",
+    "attachments": [
+      [
+        "muzzle",
+        "Monolithic Suppressor"
+      ],
+      [
+        "optic",
+        "G.I. Mini Reflex"
+      ],
+      [
+        "magazine",
+        "26 Round Mags"
+      ],
+      [
+        "rearGrip",
+        "Stippled Grip Tape"
+      ]
+    ]
+  }
+}

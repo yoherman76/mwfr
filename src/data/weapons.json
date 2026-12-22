@@ -1,0 +1,884 @@
+[
+  {
+    "id": "1911",
+    "name": "1911",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 59,
+      "range": 44,
+      "accuracy": 55,
+      "mobility": 80,
+      "control": 69,
+      "fireRate": 55
+    }
+  },
+  {
+    "id": "357",
+    "name": ".357",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 63,
+      "range": 56,
+      "accuracy": 60,
+      "mobility": 76,
+      "control": 65,
+      "fireRate": 44
+    }
+  },
+  {
+    "id": "50-gs",
+    "name": ".50 GS",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 65,
+      "range": 52,
+      "accuracy": 54,
+      "mobility": 77,
+      "control": 60,
+      "fireRate": 53
+    }
+  },
+  {
+    "id": "725",
+    "name": "725",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 85,
+      "range": 56,
+      "accuracy": 70,
+      "mobility": 62,
+      "control": 60,
+      "fireRate": 50
+    }
+  },
+  {
+    "id": "ak-47",
+    "name": "AK-47",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 67,
+      "accuracy": 68,
+      "mobility": 59,
+      "control": 68,
+      "fireRate": 61
+    }
+  },
+  {
+    "id": "an-94",
+    "name": "AN-94",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 73,
+      "range": 62,
+      "accuracy": 74,
+      "mobility": 62,
+      "control": 71,
+      "fireRate": 68
+    }
+  },
+  {
+    "id": "as-val",
+    "name": "AS VAL",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 59,
+      "accuracy": 69,
+      "mobility": 64,
+      "control": 69,
+      "fireRate": 77
+    }
+  },
+  {
+    "id": "aug",
+    "name": "AUG",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 70,
+      "range": 58,
+      "accuracy": 67,
+      "mobility": 65,
+      "control": 72,
+      "fireRate": 72
+    }
+  },
+  {
+    "id": "ax-50",
+    "name": "AX-50",
+    "family": "sniper",
+    "slot": "primary",
+    "stats": {
+      "damage": 85,
+      "range": 79,
+      "accuracy": 82,
+      "mobility": 44,
+      "control": 70,
+      "fireRate": 38
+    }
+  },
+  {
+    "id": "combat-knife",
+    "name": "Cuchillo de combate",
+    "family": "melee",
+    "slot": "secondary",
+    "stats": {
+      "damage": 90,
+      "range": 5,
+      "accuracy": 0,
+      "mobility": 80,
+      "control": 0,
+      "fireRate": 0
+    }
+  },
+  {
+    "id": "cr-56-amax",
+    "name": "CR-56 AMAX",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 65,
+      "accuracy": 69,
+      "mobility": 62,
+      "control": 69,
+      "fireRate": 66
+    }
+  },
+  {
+    "id": "crossbow",
+    "name": "Ballesta",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 85,
+      "range": 60,
+      "accuracy": 70,
+      "mobility": 70,
+      "control": 64,
+      "fireRate": 26
+    }
+  },
+  {
+    "id": "cx-9",
+    "name": "CX-9",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 66,
+      "range": 52,
+      "accuracy": 65,
+      "mobility": 79,
+      "control": 74,
+      "fireRate": 81
+    }
+  },
+  {
+    "id": "dragunov",
+    "name": "Dragunov",
+    "family": "sniper",
+    "slot": "primary",
+    "stats": {
+      "damage": 78,
+      "range": 75,
+      "accuracy": 81,
+      "mobility": 47,
+      "control": 65,
+      "fireRate": 47
+    }
+  },
+  {
+    "id": "dual-kodachis",
+    "name": "Kodachis dobles",
+    "family": "melee",
+    "slot": "secondary",
+    "stats": {
+      "damage": 92,
+      "range": 11,
+      "accuracy": 0,
+      "mobility": 75,
+      "control": 31,
+      "fireRate": 0
+    }
+  },
+  {
+    "id": "ebr-14",
+    "name": "EBR-14",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 73,
+      "accuracy": 77,
+      "mobility": 58,
+      "control": 72,
+      "fireRate": 57
+    }
+  },
+  {
+    "id": "fal",
+    "name": "FAL",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 79,
+      "range": 70,
+      "accuracy": 74,
+      "mobility": 60,
+      "control": 68,
+      "fireRate": 59
+    }
+  },
+  {
+    "id": "fennec",
+    "name": "Fennec",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 65,
+      "range": 50,
+      "accuracy": 71,
+      "mobility": 70,
+      "control": 73,
+      "fireRate": 82
+    }
+  },
+  {
+    "id": "finn-lmg",
+    "name": "FiNN LMG",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 74,
+      "range": 72,
+      "accuracy": 79,
+      "mobility": 54,
+      "control": 73,
+      "fireRate": 66
+    }
+  },
+  {
+    "id": "fn-scar-17",
+    "name": "FN Scar 17",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 68,
+      "accuracy": 69,
+      "mobility": 57,
+      "control": 65,
+      "fireRate": 63
+    }
+  },
+  {
+    "id": "fr-5-56",
+    "name": "FR 5.56",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 75,
+      "range": 62,
+      "accuracy": 73,
+      "mobility": 58,
+      "control": 72,
+      "fireRate": 72
+    }
+  },
+  {
+    "id": "grau-5-56",
+    "name": "Grau 5.56",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 72,
+      "range": 66,
+      "accuracy": 70,
+      "mobility": 65,
+      "control": 70,
+      "fireRate": 72
+    }
+  },
+  {
+    "id": "hdr",
+    "name": "HDR",
+    "family": "sniper",
+    "slot": "primary",
+    "stats": {
+      "damage": 86,
+      "range": 83,
+      "accuracy": 83,
+      "mobility": 43,
+      "control": 65,
+      "fireRate": 36
+    }
+  },
+  {
+    "id": "holger-26",
+    "name": "Holger-26",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 73,
+      "range": 76,
+      "accuracy": 73,
+      "mobility": 52,
+      "control": 72,
+      "fireRate": 70
+    }
+  },
+  {
+    "id": "iso-apc9",
+    "name": "ISO",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 68,
+      "range": 51,
+      "accuracy": 65,
+      "mobility": 74,
+      "control": 77,
+      "fireRate": 77
+    }
+  },
+  {
+    "id": "jak-12",
+    "name": "JAK-12",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 75,
+      "range": 40,
+      "accuracy": 56,
+      "mobility": 70,
+      "control": 73,
+      "fireRate": 53
+    }
+  },
+  {
+    "id": "jokr",
+    "name": "JOKR",
+    "family": "launcher",
+    "slot": "secondary",
+    "stats": {
+      "damage": 80,
+      "range": 95,
+      "accuracy": 90,
+      "mobility": 42,
+      "control": 40,
+      "fireRate": 25
+    }
+  },
+  {
+    "id": "kali-sticks",
+    "name": "Kali Sticks",
+    "family": "melee",
+    "slot": "secondary",
+    "stats": {
+      "damage": 84,
+      "range": 8,
+      "accuracy": 0,
+      "mobility": 82,
+      "control": 35,
+      "fireRate": 0
+    }
+  },
+  {
+    "id": "kar98k",
+    "name": "Kar98k",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 82,
+      "range": 75,
+      "accuracy": 76,
+      "mobility": 53,
+      "control": 68,
+      "fireRate": 41
+    }
+  },
+  {
+    "id": "kilo-141",
+    "name": "Kilo 141",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 73,
+      "range": 64,
+      "accuracy": 70,
+      "mobility": 61,
+      "control": 72,
+      "fireRate": 73
+    }
+  },
+  {
+    "id": "m13",
+    "name": "M13",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 71,
+      "range": 64,
+      "accuracy": 72,
+      "mobility": 62,
+      "control": 74,
+      "fireRate": 77
+    }
+  },
+  {
+    "id": "m19",
+    "name": "M19",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 55,
+      "range": 40,
+      "accuracy": 57,
+      "mobility": 82,
+      "control": 72,
+      "fireRate": 60
+    }
+  },
+  {
+    "id": "m4a1",
+    "name": "M4A1",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 72,
+      "range": 63,
+      "accuracy": 71,
+      "mobility": 63,
+      "control": 71,
+      "fireRate": 75
+    }
+  },
+  {
+    "id": "m91",
+    "name": "M91",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 77,
+      "accuracy": 74,
+      "mobility": 51,
+      "control": 65,
+      "fireRate": 66
+    }
+  },
+  {
+    "id": "mg34",
+    "name": "MG34",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 77,
+      "range": 78,
+      "accuracy": 72,
+      "mobility": 48,
+      "control": 72,
+      "fireRate": 70
+    }
+  },
+  {
+    "id": "mgl-32-grenade-launcher",
+    "name": "MGL-32",
+    "family": "launcher",
+    "slot": "special",
+    "stats": {
+      "damage": 84,
+      "range": 83,
+      "accuracy": 55,
+      "mobility": 52,
+      "control": 30,
+      "fireRate": 28
+    }
+  },
+  {
+    "id": "mk2-carbine",
+    "name": "MK2 Carbine",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 80,
+      "range": 68,
+      "accuracy": 78,
+      "mobility": 66,
+      "control": 60,
+      "fireRate": 45
+    }
+  },
+  {
+    "id": "mk9-bruen",
+    "name": "Bruen MK9",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 73,
+      "range": 74,
+      "accuracy": 78,
+      "mobility": 52,
+      "control": 69,
+      "fireRate": 73
+    }
+  },
+  {
+    "id": "model-680",
+    "name": "Model 680",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 82,
+      "range": 45,
+      "accuracy": 60,
+      "mobility": 69,
+      "control": 65,
+      "fireRate": 45
+    }
+  },
+  {
+    "id": "mp5",
+    "name": "MP5",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 69,
+      "range": 55,
+      "accuracy": 66,
+      "mobility": 73,
+      "control": 77,
+      "fireRate": 75
+    }
+  },
+  {
+    "id": "mp7",
+    "name": "MP7",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 64,
+      "range": 47,
+      "accuracy": 63,
+      "mobility": 75,
+      "control": 76,
+      "fireRate": 79
+    }
+  },
+  {
+    "id": "oden",
+    "name": "Oden",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 79,
+      "range": 68,
+      "accuracy": 65,
+      "mobility": 56,
+      "control": 60,
+      "fireRate": 58
+    }
+  },
+  {
+    "id": "origin-12-shotgun",
+    "name": "Origin 12",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 38,
+      "accuracy": 50,
+      "mobility": 76,
+      "control": 70,
+      "fireRate": 49
+    }
+  },
+  {
+    "id": "p90",
+    "name": "P90",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 65,
+      "range": 52,
+      "accuracy": 69,
+      "mobility": 70,
+      "control": 74,
+      "fireRate": 78
+    }
+  },
+  {
+    "id": "pila",
+    "name": "PILA",
+    "family": "launcher",
+    "slot": "secondary",
+    "stats": {
+      "damage": 82,
+      "range": 90,
+      "accuracy": 68,
+      "mobility": 47,
+      "control": 30,
+      "fireRate": 25
+    }
+  },
+  {
+    "id": "pkm",
+    "name": "PKM",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 77,
+      "range": 76,
+      "accuracy": 75,
+      "mobility": 50,
+      "control": 65,
+      "fireRate": 68
+    }
+  },
+  {
+    "id": "pp19-bizon",
+    "name": "PP19 Bizon",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 72,
+      "range": 53,
+      "accuracy": 64,
+      "mobility": 68,
+      "control": 75,
+      "fireRate": 67
+    }
+  },
+  {
+    "id": "r9-0-shotgun",
+    "name": "R9-0",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 79,
+      "range": 42,
+      "accuracy": 55,
+      "mobility": 71,
+      "control": 75,
+      "fireRate": 51
+    }
+  },
+  {
+    "id": "raal-mg",
+    "name": "RAAL MG",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 81,
+      "range": 82,
+      "accuracy": 71,
+      "mobility": 47,
+      "control": 64,
+      "fireRate": 63
+    }
+  },
+  {
+    "id": "ram-7",
+    "name": "RAM-7",
+    "family": "assault",
+    "slot": "primary",
+    "stats": {
+      "damage": 73,
+      "range": 60,
+      "accuracy": 70,
+      "mobility": 66,
+      "control": 73,
+      "fireRate": 76
+    }
+  },
+  {
+    "id": "renetti",
+    "name": "Renetti",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 55,
+      "range": 41,
+      "accuracy": 60,
+      "mobility": 80,
+      "control": 70,
+      "fireRate": 62
+    }
+  },
+  {
+    "id": "riot-shield",
+    "name": "Escudo antidisturbios",
+    "family": "melee",
+    "slot": "primary",
+    "stats": {
+      "damage": 90,
+      "range": 5,
+      "accuracy": 0,
+      "mobility": 80,
+      "control": 0,
+      "fireRate": 0
+    }
+  },
+  {
+    "id": "rpg-7",
+    "name": "RPG-7",
+    "family": "launcher",
+    "slot": "secondary",
+    "stats": {
+      "damage": 86,
+      "range": 85,
+      "accuracy": 56,
+      "mobility": 49,
+      "control": 40,
+      "fireRate": 30
+    }
+  },
+  {
+    "id": "rytec-amr",
+    "name": "Rytec AMR",
+    "family": "sniper",
+    "slot": "primary",
+    "stats": {
+      "damage": 84,
+      "range": 78,
+      "accuracy": 80,
+      "mobility": 40,
+      "control": 65,
+      "fireRate": 50
+    }
+  },
+  {
+    "id": "sa87",
+    "name": "SA87",
+    "family": "lmg",
+    "slot": "primary",
+    "stats": {
+      "damage": 74,
+      "range": 77,
+      "accuracy": 73,
+      "mobility": 53,
+      "control": 70,
+      "fireRate": 64
+    }
+  },
+  {
+    "id": "sks",
+    "name": "SKS",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 76,
+      "range": 71,
+      "accuracy": 75,
+      "mobility": 59,
+      "control": 73,
+      "fireRate": 52
+    }
+  },
+  {
+    "id": "sp-r-208",
+    "name": "SP-R 208",
+    "family": "marksman",
+    "slot": "primary",
+    "stats": {
+      "damage": 84,
+      "range": 78,
+      "accuracy": 76,
+      "mobility": 51,
+      "control": 65,
+      "fireRate": 39
+    }
+  },
+  {
+    "id": "strela-p",
+    "name": "Strela-P",
+    "family": "launcher",
+    "slot": "secondary",
+    "stats": {
+      "damage": 88,
+      "range": 87,
+      "accuracy": 70,
+      "mobility": 47,
+      "control": 35,
+      "fireRate": 30
+    }
+  },
+  {
+    "id": "striker-45",
+    "name": "Striker 45",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 75,
+      "range": 61,
+      "accuracy": 68,
+      "mobility": 72,
+      "control": 72,
+      "fireRate": 64
+    }
+  },
+  {
+    "id": "sykov",
+    "name": "Sykov",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 57,
+      "range": 43,
+      "accuracy": 53,
+      "mobility": 80,
+      "control": 71,
+      "fireRate": 57
+    }
+  },
+  {
+    "id": "uzi",
+    "name": "Uzi",
+    "family": "smg",
+    "slot": "primary",
+    "stats": {
+      "damage": 70,
+      "range": 49,
+      "accuracy": 61,
+      "mobility": 78,
+      "control": 78,
+      "fireRate": 64
+    }
+  },
+  {
+    "id": "vlk-rogue",
+    "name": "VLK Rogue",
+    "family": "shotgun",
+    "slot": "primary",
+    "stats": {
+      "damage": 78,
+      "range": 42,
+      "accuracy": 57,
+      "mobility": 78,
+      "control": 68,
+      "fireRate": 51
+    }
+  },
+  {
+    "id": "x16",
+    "name": "X16",
+    "family": "handgun",
+    "slot": "secondary",
+    "stats": {
+      "damage": 57,
+      "range": 42,
+      "accuracy": 55,
+      "mobility": 81,
+      "control": 70,
+      "fireRate": 58
+    }
+  }
+]
