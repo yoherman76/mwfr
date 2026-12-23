@@ -1,0 +1,114 @@
+@media (prefers-reduced-motion: no-preference) {
+  .explore svg { animation: point-down 1.8s ease-in-out infinite; }
+  @keyframes point-down {
+    0%, 60%, 100% { translate: 0 -2px; }
+    30% { translate: 0 4px; }
+  }
+
+  body[data-page="inicio"] .rail { animation: show-rail .45s var(--ease-arrive); }
+  @keyframes show-rail { from { transform: translateY(100%); } }
+
+  @supports (animation-timeline: scroll()) {
+    .opening-emblem, .explore, .opening-canvas, .overview-link {
+      animation: exit-emblem linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 80dvh;
+    }
+    .opening-canvas { animation-name: recede; }
+    .explore { animation-name: fade-out; animation-range-end: 26dvh; }
+    .overview-link {
+      animation-name: enter-index;
+      animation-range: var(--start, 10dvh) calc(var(--start, 10dvh) + 52dvh);
+    }
+    @keyframes exit-emblem { to { opacity: 0; transform: translateY(32dvh) scale(.6); } }
+    @keyframes recede { to { opacity: .14; transform: translateY(42dvh); } }
+    @keyframes fade-out { to { opacity: 0; } }
+    @keyframes enter-index { from { opacity: 0; transform: translateY(48px); } }
+  }
+
+  .rail { view-transition-name: archive-navigation; }
+  ::view-transition { pointer-events: none; }
+  ::view-transition-group(root), ::view-transition-group(archive-navigation) {
+    animation-duration: var(--motion-expand);
+  }
+  ::view-transition-old(root) {
+    animation: leave-page var(--motion-expand) var(--ease-arrive) both;
+    mix-blend-mode: normal;
+  }
+  ::view-transition-new(root) {
+    animation: enter-page var(--motion-expand) var(--ease-arrive) both;
+    mix-blend-mode: normal;
+  }
+  @keyframes leave-page { to { opacity: .7; } }
+  @keyframes enter-page {
+    from { opacity: .25; clip-path: inset(0 55% 0 0); }
+    to { opacity: 1; clip-path: inset(0); }
+  }
+
+  .is-new, .is-changing-view { animation: reveal-content var(--motion-expand) var(--ease-arrive) backwards; }
+  .is-new { animation-delay: var(--reveal-delay, 0ms); }
+  @keyframes reveal-content { from { opacity: .15; transform: translateY(18px); } }
+
+  .map-fold-enter-active {
+    clip-path: inset(0);
+    transition: clip-path var(--motion-expand) var(--ease-arrive), opacity var(--motion-standard);
+  }
+  .map-fold-enter-from {
+    clip-path: inset(0 0 100% 0);
+    opacity: 0;
+  }
+  .map-fold-leave-active {
+    overflow: clip;
+    transition: grid-template-rows var(--motion-expand) var(--ease-arrive), opacity var(--motion-standard);
+  }
+  .map-fold-leave-to {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+
+  .is-revealing { animation: reveal-section var(--motion-expand) var(--ease-arrive); }
+  @keyframes reveal-section {
+    from { opacity: .4; clip-path: inset(0 24% 0 0); }
+    to { opacity: 1; clip-path: inset(0); }
+  }
+
+  @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+    .perk-entry { interpolate-size: allow-keywords; }
+    .perk-entry::details-content {
+      block-size: 0;
+      overflow: visible clip;
+      transition: block-size var(--motion-expand) var(--ease-arrive), content-visibility var(--motion-expand) allow-discrete;
+    }
+    .perk-entry[open]::details-content { block-size: auto; }
+  }
+
+  #weapon-detail {
+    --detail-duration: var(--motion-standard);
+    --detail-easing: var(--ease-depart);
+    opacity: 0;
+    transform: translateY(8px) scale(.99);
+    transition: opacity var(--motion-standard) ease-out, transform var(--detail-duration) var(--detail-easing),
+      display var(--detail-duration) allow-discrete, overlay var(--detail-duration) allow-discrete;
+  }
+  #weapon-detail[open] {
+    --detail-duration: var(--motion-expand);
+    --detail-easing: var(--ease-arrive);
+    opacity: 1;
+    transform: none;
+  }
+  #weapon-detail::backdrop {
+    background-color: transparent;
+    transition: background-color var(--motion-standard) ease, display var(--motion-standard) allow-discrete,
+      overlay var(--motion-standard) allow-discrete;
+  }
+  #weapon-detail[open]::backdrop { background-color: #000b; }
+
+  @starting-style {
+    #weapon-detail[open] { opacity: 0; transform: translateY(32px) scale(.95); }
+    #weapon-detail[open]::backdrop { background-color: transparent; }
+  }
+
+  .stat-fill { transform: scaleX(0); transform-origin: left center; }
+  .is-visible .stat-fill { animation: grow-stat 680ms var(--ease-arrive) var(--stat-delay) both; }
+  @keyframes grow-stat { to { transform: scaleX(1); } }
+}

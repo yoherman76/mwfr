@@ -6,20 +6,11 @@
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Combinaciones de ventajas para el multijugador de Modern Warfare (2019).">
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%emblema.svg">
-    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
-    <link rel="stylesheet" href="/src/styles.css">
     <title>Ventajas — Archivo MW19</title>
+    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
+    <script type="module" blocking="render" src="/src/entries/perks.js"></script>
   </head>
   <body data-page="ventajas">
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
-    <main id="contenido" tabindex="-1" class="frame guide">
-      <header class="guide-header">
-        <h1 id="perks-title" class="display">Ventajas</h1>
-        <p>Combinaciones de tres ventajas para distintos roles del multijugador.</p>
-      </header>
-      <div class="directory" id="perks-list"></div>
-    </main>
-    <nav class="rail" aria-label="Navegación principal"></nav>
-    <script type="module" src="/src/perks.js"></script>
+    <div id="app"></div>
   </body>
 </html>

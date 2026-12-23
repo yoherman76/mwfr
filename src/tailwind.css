@@ -1,0 +1,237 @@
+@import "tailwindcss";
+@import "./motion.css";
+
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@theme {
+  --font-sans: "Inter Variable", Inter, Arial, sans-serif;
+  --color-tile: #131313;
+  --color-acid: #d3de5d;
+  --color-muted: #565656;
+  --ease-arrive: cubic-bezier(.2, .8, .2, 1);
+}
+
+@layer base {
+  :root {
+    --rail: 54px;
+    --gutter: clamp(18px, 2.5vw, 36px);
+    --motion-standard: 230ms;
+    --motion-expand: 390ms;
+    --ease-depart: cubic-bezier(.4, 0, 1, 1);
+    --scrollbar-thumb: #858585;
+    font-synthesis: none;
+    @variant max-[650px] { --rail: 56px; }
+  }
+
+  html { @apply scroll-pt-6 scroll-pb-[calc(var(--rail)+16px)] motion-safe:scroll-smooth; }
+  html:has(body[data-page="inicio"]) { @apply scroll-p-0 motion-safe:snap-y motion-safe:snap-mandatory; }
+  html:has(.maps-guide):not(:has(#map-list)) { overflow-y: hidden; }
+  body { @apply min-h-dvh bg-white pb-(--rail) leading-[normal] text-black; }
+  body[data-page="inicio"] { @apply pb-0; }
+  body:has(dialog[open]) { @apply overflow-hidden; }
+  main:focus-visible { @apply outline-none; }
+  ::selection { @apply bg-acid text-black; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-current; }
+  button, select, summary { @apply cursor-pointer; }
+
+  @media (forced-colors: none) {
+    @supports selector(::-webkit-scrollbar) {
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        border-radius: 999px;
+        background-color: var(--scrollbar-thumb);
+      }
+
+      ::-webkit-scrollbar-thumb:hover { background-color: #717171; }
+      ::-webkit-scrollbar-button { display: none; }
+      ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background-color: transparent; }
+    }
+
+    @supports not selector(::-webkit-scrollbar) {
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--scrollbar-thumb) transparent;
+      }
+    }
+  }
+}
+
+@utility frame {
+  @apply mx-auto w-[min(calc(100%-var(--gutter)*2),1380px)];
+}
+
+@utility display-title {
+  @apply wrap-anywhere text-[clamp(56px,9.2vw,136px)] leading-[.96] font-[850] tracking-[-.045em] uppercase;
+}
+
+@utility section-heading {
+  @apply grid grid-cols-[minmax(0,1fr)_minmax(190px,23%)] items-end gap-[29px] max-[650px]:grid-cols-1 max-[650px]:gap-[13px];
+}
+
+@utility heading-copy {
+  @apply max-w-[34ch] text-[clamp(15px,1.4vw,19px)] leading-[1.42] font-[540];
+}
+
+@utility guide {
+  @apply pb-[clamp(48px,6vw,90px)];
+}
+
+@utility guide-heading {
+  @apply pt-[clamp(48px,6vw,90px)] pb-[clamp(28px,4vw,52px)];
+}
+
+@layer components {
+  .camo-heading {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .camo-heading::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 32%;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--camo-image) center / cover no-repeat;
+    mask-image: radial-gradient(ellipse at 74% 50%, #000 8%, transparent 72%);
+    opacity: .24;
+  }
+
+  .camo-heading--catalog { --camo-image: url("./assets/camuflajes/web/platino-topografico-claro.webp"); }
+
+  .camo-rail {
+    background-image:
+      linear-gradient(#0006, #0006),
+      url("./assets/camuflajes/web/platino-topografico-oscuro.webp");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .camo-cover {
+    background-image:
+      radial-gradient(ellipse at center, #000d, #0005 72%),
+      url("./assets/camuflajes/web/oro-envejecido-oscuro.webp");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .camo-showcase {
+    background-image:
+      linear-gradient(#000c, #0005 62%, #0009),
+      url("./assets/camuflajes/web/oro-envejecido-oscuro.webp");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .camo-exhibit {
+    background-color: var(--color-tile);
+    background-image: linear-gradient(#0005, transparent 30% 65%, #0006), var(--camo-image);
+    background-position: center;
+    background-size: cover;
+    border: 1px solid #fff3;
+    text-shadow: 0 1px 3px #000b;
+  }
+
+  .camo-exhibit[data-camo="damasco"] { --camo-image: url("./assets/camuflajes/web/damasco-vetas-azules-y-rojas-oscuro.webp"); }
+  .camo-exhibit[data-camo="platino"] {
+    background-color: #c8cacf;
+    background-image: url("./assets/camuflajes/web/platino-desgastado.webp");
+    color: #080808;
+    text-shadow: none;
+  }
+  .camo-exhibit[data-camo="oro"] { --camo-image: url("./assets/camuflajes/web/oro-topografico-oscuro.webp"); }
+
+  @media (max-width: 650px) {
+    .camo-heading::before { inset-inline-start: 10%; }
+  }
+
+  @media (forced-colors: active) {
+    .camo-heading::before { display: none; }
+    .camo-cover, .camo-showcase, .camo-exhibit, .camo-rail { background-image: none; }
+    .camo-exhibit { border-color: ButtonText; text-shadow: none; }
+  }
+}
+
+@media (max-height: 500px) {
+  .maps-guide .guide-heading { padding-block: 16px; }
+  .maps-guide .display-title { font-size: clamp(36px, 9.2vw, 56px); }
+}
+
+@utility search-field {
+  @apply flex w-[min(285px,100%)] min-w-0 items-center gap-2 rounded-full border border-black/10 bg-[#f7f7f7] px-3.5 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 max-[650px]:w-full;
+}
+
+@utility search-input {
+  @apply h-11 w-full min-w-0 bg-transparent text-sm outline-none max-[650px]:text-base;
+}
+
+@utility select-input {
+  @apply min-h-11 w-full justify-center rounded-full border border-black/10 bg-[#f7f7f7] px-8 py-2 text-center text-sm font-medium text-black hover:bg-[#efefef];
+  text-align-last: center;
+  @media (forced-colors: none) { appearance: none; }
+}
+
+@utility select-field {
+  @apply relative inline-block;
+  &::after {
+    @apply pointer-events-none absolute top-1/2 right-4 size-[7px] -translate-y-[70%] rotate-45 border-r border-b content-[''] forced-colors:hidden;
+  }
+}
+
+@supports (appearance: base-select) and selector(::picker(select)) {
+  @media (forced-colors: none) {
+    .select-input, .select-input::picker(select) { appearance: base-select; }
+    .select-input::picker-icon { display: none; }
+    .select-input::picker(select) {
+      @apply mt-1.5 min-w-44 rounded-2xl border border-black/10 bg-white p-1.5 text-sm text-black shadow-[0_8px_24px_#0002];
+    }
+    .select-input option {
+      @apply min-h-10 items-center rounded-xl px-2.5 py-2 hover:bg-black/5 focus-visible:bg-black/5;
+      text-align: start;
+      text-align-last: start;
+    }
+    .select-input option:checked {
+      @apply bg-acid font-semibold;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .select-input::picker(select) {
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+        transition: opacity var(--motion-standard), clip-path var(--motion-standard) var(--ease-arrive),
+          display var(--motion-standard) allow-discrete, overlay var(--motion-standard) allow-discrete;
+      }
+      .select-input:open::picker(select) {
+        opacity: 1;
+        clip-path: inset(0);
+      }
+      @starting-style {
+        .select-input:open::picker(select) {
+          opacity: 0;
+          clip-path: inset(0 0 100% 0);
+        }
+      }
+    }
+  }
+}
+
+@utility pill {
+  @apply inline-flex min-h-[51px] items-center justify-center rounded-full border-2 border-black bg-black px-5 text-sm text-white hover:bg-white hover:text-black motion-safe:press-motion;
+}
+
+@utility press-motion {
+  @apply transition-[scale,translate] duration-[100ms,230ms] ease-[ease-out,var(--ease-arrive)] active:scale-97;
+}
+
+@utility float-arrow {
+  @apply transition-[translate] duration-[230ms] ease-arrive group-hover:translate-x-1 group-hover:-translate-y-1 group-focus-visible:translate-x-1 group-focus-visible:-translate-y-1;
+}

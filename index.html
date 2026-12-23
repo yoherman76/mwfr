@@ -6,59 +6,11 @@
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Enciclopedia de armas, clases, ventajas y mapas de Modern Warfare (2019).">
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%emblema.svg">
-    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
-    <link rel="stylesheet" href="/src/styles.css">
     <title>Archivo MW19 — Modern Warfare (2019)</title>
+    <style media="(prefers-reduced-motion: no-preference)">@view-transition { navigation: auto; }</style>
+    <script type="module" blocking="render" src="/src/entries/home.js"></script>
   </head>
   <body data-page="inicio">
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
-    <header id="inicio" class="opening" aria-label="Archivo de Modern Warfare (2019)">
-      <canvas id="pixel-field" aria-hidden="true"></canvas>
-      <a class="opening-emblem" href="#contenido" aria-label="Explorar Archivo MW19">
-        <img src="%BASE_URL%emblema.svg" width="284" height="268" alt="" fetchpriority="high">
-        <span>Archivo <b>MW19</b></span>
-      </a>
-      <a class="explore" href="#contenido">
-        Explorar
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3v17m-7-7 7 7 7-7"/>
-        </svg>
-      </a>
-    </header>
-
-    <main id="contenido" tabindex="-1" class="overview frame">
-      <header class="intro">
-        <div>
-          <p class="intro-game">Modern Warfare (2019)</p>
-          <h1 class="display">El archivo.</h1>
-        </div>
-        <p>Consulta las estadísticas, las clases y los mapas del multijugador de Modern Warfare.</p>
-      </header>
-
-      <div class="overview-links" aria-label="Secciones del archivo">
-        <a href="%BASE_URL%arsenal/">
-          <h2>Arsenal</h2>
-          <p>Compara seis estadísticas de 63 armas.</p>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <a href="%BASE_URL%clases/">
-          <h2>Clases</h2>
-          <p>Configuraciones del Armero para distintos estilos de juego.</p>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <a href="%BASE_URL%ventajas/">
-          <h2>Ventajas</h2>
-          <p>Combinaciones de tres ventajas para cada rol.</p>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <a href="%BASE_URL%mapas/">
-          <h2>Mapas</h2>
-          <p>Planos tácticos originales y zonas del multijugador.</p>
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </main>
-    <nav class="rail" aria-label="Navegación principal" hidden></nav>
-    <script type="module" src="/src/home.js"></script>
+    <div id="app"></div>
   </body>
 </html>

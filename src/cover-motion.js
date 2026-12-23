@@ -1,30 +1,6 @@
-import { renderNavigation } from './site.js';
-import { drawPixelField } from './pixel-field.js';
-
-const previousHash = location.hash;
-const previousSection = previousHash.slice(1);
-const oldWeaponLink = /^#arma\/[a-z0-9-]+(?:\/(estadisticas|clase))?$/.exec(previousHash);
-
-if (oldWeaponLink) {
-  const section = oldWeaponLink[1] === 'clase' ? 'clases' : 'arsenal';
-  location.replace(`${import.meta.env.BASE_URL}${section}/${previousHash}`);
-} else if (['arsenal', 'clases', 'ventajas', 'mapas'].includes(previousSection)) {
-  location.replace(`${import.meta.env.BASE_URL}${previousSection}/`);
-} else {
-  const rail = renderNavigation();
-  const cover = document.querySelector('.opening');
-  const coverVisibility = new IntersectionObserver(([entry]) => {
-    rail.hidden = entry.intersectionRatio > 0.6;
-  }, { threshold: 0.6 });
-
-  coverVisibility.observe(cover);
-  snapCover(cover);
-  drawPixelField(document.querySelector('#pixel-field'));
-}
-
 // Short gestures can fall below the browser's snap threshold. Only complete
 // the step between panels, leaving any overflow in the index freely scrollable.
-function snapCover(cover) {
+export function snapCover(cover) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let destination;
   let touch;
