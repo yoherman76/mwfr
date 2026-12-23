@@ -32,7 +32,7 @@ defineExpose({ scrollToStart: () => { viewport.value.scrollLeft = 0; } });
 <template>
   <div class="navigation-strip">
     <div ref="viewport" class="frame" :class="{ 'overflow-x-auto': scrollable }">
-      <div :id="id" ref="list" class="category-nav relative isolate flex navigation-gap" role="group" :aria-label="label"
+      <div :id="id" ref="list" class="category-nav relative isolate flex gap-y-(--nav-gap)" role="group" :aria-label="label"
         :class="scrollable ? 'min-w-max' : 'flex-wrap'">
         <NavigationButton v-for="(text, key) in categories" :key="key" :data-family="key" :aria-pressed="active === key"
           class="min-h-13 flex-auto px-3 text-center text-xs whitespace-nowrap"
@@ -45,8 +45,27 @@ defineExpose({ scrollToStart: () => { viewport.value.scrollLeft = 0; } });
 </template>
 
 <style scoped>
+.category-nav > .nav-tab {
+  background-size: calc(100% - var(--nav-gap)) 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (forced-colors: none) {
+  .category-nav > .nav-tab:is(:hover, [aria-pressed="true"], [data-category-indicator]) {
+    --category-line-inset: calc(var(--nav-gap) / 2);
+    border-image: linear-gradient(
+      to right,
+      var(--control-border) var(--category-line-inset),
+      var(--nav-active-line) var(--category-line-inset) calc(100% - var(--category-line-inset)),
+      var(--control-border) calc(100% - var(--category-line-inset))
+    ) 1 0;
+  }
+}
+
 .category-nav:has([data-category-indicator]:not([hidden])) button[aria-pressed="true"] {
-  border-bottom-color: transparent;
+  border-bottom-color: var(--control-border);
+  border-image: none;
   background-image: none;
 }
 </style>
