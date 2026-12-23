@@ -6,6 +6,7 @@ defineProps({
 const paths = {
   arrow: 'M6 18 18 6M8 6h10v10',
   down: 'M12 3v17m-7-7 7 7 7-7',
+  chevron: 'm6 9 6 6 6-6',
   close: 'm6 6 12 12M18 6 6 18'
 };
 </script>
@@ -16,10 +17,6 @@ const paths = {
     <template v-if="name === 'search'">
       <circle cx="10.5" cy="10.5" r="6" />
       <path d="m15 15 4 4" />
-    </template>
-    <template v-else-if="name === 'expand'">
-      <path d="M5 12h14" />
-      <path class="origin-center rotate-90 transition-[rotate,opacity] duration-[230ms] group-open:rotate-0 group-open:opacity-0 motion-reduce:transition-none" d="M5 12h14" />
     </template>
     <path v-else :d="paths[name]" />
   </svg>

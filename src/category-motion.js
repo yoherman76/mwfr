@@ -10,11 +10,13 @@ export function createCategoryMotion(list, indicator) {
   }
 
   reduced.addEventListener('change', stop);
-  new ResizeObserver(stop).observe(list);
+  const size = new ResizeObserver(stop);
+  size.observe(list);
 
-  return function select(button) {
+  function select(button) {
     if (active === button) return;
-    if (reduced.matches || !indicator.animate) {
+    if (!active || !button || reduced.matches || !indicator.animate) {
+      stop();
       active = button;
       return;
     }
@@ -44,4 +46,12 @@ export function createCategoryMotion(list, indicator) {
       if (slide === animation) stop();
     };
   };
+
+  function destroy() {
+    stop();
+    size.disconnect();
+    reduced.removeEventListener('change', stop);
+  }
+
+  return { select, destroy };
 }

@@ -3,6 +3,7 @@ export function drawPixelField(canvas) {
   if (!context) return;
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const cycleDuration = 10_000;
   let visible = false;
   let frame = 0;
   let width = 0;
@@ -11,7 +12,7 @@ export function drawPixelField(canvas) {
   let dots = [];
 
   function paint(time) {
-    const phase = reducedMotion.matches ? 0 : (time % 12000) / 12000 * 2 * Math.PI;
+    const phase = reducedMotion.matches ? 0 : (time % cycleDuration) / cycleDuration * 2 * Math.PI;
     context.clearRect(0, 0, width, height);
 
     for (const { x, y, u, v, basin, texture } of dots) {

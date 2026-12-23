@@ -1,7 +1,7 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 
-defineProps({ image: String });
+defineProps({ image: String, dark: Boolean });
 
 const banner = ref(null);
 const visible = ref(false);
@@ -23,7 +23,7 @@ onBeforeUnmount(() => observer?.disconnect());
 </script>
 
 <template>
-  <header ref="banner" class="camo-banner" :class="{ 'is-visible': visible }">
+  <header ref="banner" class="camo-banner" :class="{ 'camo-banner--dark': dark, 'is-visible': visible }">
     <div class="camo-banner__clip" aria-hidden="true">
       <div class="camo-banner__texture" :style="image ? { backgroundImage: `url(${JSON.stringify(image)})` } : undefined"></div>
     </div>
@@ -50,6 +50,11 @@ onBeforeUnmount(() => observer?.disconnect());
   width: 100%;
   height: 100%;
   background: url("../assets/camuflajes/web/platino-topografico-claro.webp") center / cover no-repeat;
+}
+
+.camo-banner--dark {
+  color: #fff;
+  background-color: #222;
 }
 
 @media (prefers-reduced-motion: no-preference) {

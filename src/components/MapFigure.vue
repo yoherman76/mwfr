@@ -15,7 +15,7 @@ defineEmits(['expand']);
       :class="{ 'cursor-zoom-in': !expanded }" @click="!expanded && $emit('expand', $event.currentTarget)">
       <img class="block h-auto w-full rounded-md bg-tile object-contain" :src="image.url" :alt="image.alt" :width="image.width" :height="image.height" decoding="async">
       <span v-for="([x, y], index) in markers" :key="index" :style="{ left: `${x}%`, top: `${y}%` }" aria-hidden="true"
-        class="absolute grid aspect-square w-[clamp(18px,5%,38px)] -translate-1/2 place-items-center rounded-full border border-black bg-acid text-[clamp(11px,1.7vw,18px)] font-extrabold">{{ index + 1 }}</span>
+        class="absolute grid aspect-square w-[clamp(18px,5%,38px)] -translate-1/2 place-items-center rounded-full border border-black bg-acid text-[clamp(11px,1.7vw,18px)] font-extrabold text-black">{{ index + 1 }}</span>
     </component>
   </figure>
 </template>

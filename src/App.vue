@@ -1,13 +1,20 @@
 <script setup>
-import { ref } from 'vue';
+import { onBeforeUnmount, onMounted, ref } from 'vue';
 import SiteNavigation from './components/SiteNavigation.vue';
+import { settleSectionScroll } from './site.js';
 
-defineProps({
+const props = defineProps({
   page: { type: String, required: true },
   view: { type: Object, required: true }
 });
 
 const showNavigation = ref(false);
+let stopSectionScroll;
+
+onMounted(() => {
+  if (['clases', 'ventajas', 'mapas'].includes(props.page)) stopSectionScroll = settleSectionScroll();
+});
+onBeforeUnmount(() => stopSectionScroll?.());
 </script>
 
 <template>

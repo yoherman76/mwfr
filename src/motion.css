@@ -73,13 +73,13 @@
   }
 
   @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
-    .perk-entry { interpolate-size: allow-keywords; }
-    .perk-entry::details-content {
+    .disclosure { interpolate-size: allow-keywords; }
+    .disclosure::details-content {
       block-size: 0;
       overflow: visible clip;
       transition: block-size var(--motion-expand) var(--ease-arrive), content-visibility var(--motion-expand) allow-discrete;
     }
-    .perk-entry[open]::details-content { block-size: auto; }
+    .disclosure[open]::details-content { block-size: auto; }
   }
 
   #weapon-detail {
