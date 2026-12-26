@@ -12,7 +12,7 @@ const base = import.meta.env.BASE_URL;
 const sections = [
   ['arsenal', 'Arsenal', 'Compara seis estadísticas de 63 armas.'],
   ['clases', 'Clases', 'Configuraciones del Armero para distintos estilos de juego.'],
-  ['ventajas', 'Ventajas', 'Combinaciones de tres ventajas para cada rol.'],
+  ['ventajas', 'Ventajas', 'Efectos de las ventajas y las mejoras de campo.'],
   ['mapas', 'Mapas', 'Planos tácticos originales y zonas del multijugador.']
 ];
 

@@ -1,0 +1,22 @@
+<script setup>
+defineProps({ perk: { type: Object, required: true } });
+</script>
+
+<template>
+  <span aria-hidden="true" class="emblem" :style="{ '--column': perk.icon, '--row': perk.slot - 1 }"></span>
+</template>
+
+<style scoped>
+.emblem {
+  display: block;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  background-color: currentColor;
+  /* The six columns and three rows follow the order of the perks in the guide. */
+  mask-image: url('/images/guide/insignias.webp');
+  mask-mode: luminance;
+  mask-size: 675% auto;
+  mask-position: calc(2.8% + var(--column) * 19%) calc(3.75% + var(--row) * 45.7%);
+  mask-repeat: no-repeat;
+}
+</style>

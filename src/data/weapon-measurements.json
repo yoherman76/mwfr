@@ -1,0 +1,148 @@
+{
+  "m4a1": {
+    "source": {
+      "url": "https://docs.google.com/spreadsheets/d/1tvJ8E1Lu8CMxj3iuL4Rx1H28MWdxYu-V95DCGinPIVY/edit?gid=1517716305#gid=1517716305",
+      "patch": "1.24",
+      "range": "A1:AM4",
+      "credits": ["TheXclusiveAce", "Drift0r"]
+    },
+    "baseStats": {
+      "damage": [28, 22, 18],
+      "headshotDamage": [42, 33, 27],
+      "shotsToKill": [4, 5, 6],
+      "maxFireRateRpm": 833,
+      "torsoTimeToKillMs": [216, 288, 360],
+      "rangeThresholdsM": [26, 45],
+      "adsMs": 250,
+      "minimumAdsMs": 166,
+      "sprintToFireMs": 267,
+      "reloadAddSeconds": 1.39,
+      "moveSpeedPercent": 95,
+      "adsStrafeSpeedPercent": 50
+    },
+    "attachments": [
+      {
+        "slot": "barrel",
+        "name": "Stock M16 Grenadier",
+        "effects": [
+          { "stat": "rangeThresholdsM", "operation": "multiply", "value": 1.4, "cell": "R2" },
+          { "stat": "adsMs", "operation": "add", "value": 2, "unit": "frames", "cell": "U2" }
+        ]
+      },
+      {
+        "slot": "barrel",
+        "name": "Corvus Custom Marksman",
+        "effects": [
+          { "stat": "rangeThresholdsM", "operation": "multiply", "value": 1.3, "cell": "S2" },
+          { "stat": "adsMs", "operation": "add", "value": 1, "unit": "frames", "cell": "V2" }
+        ]
+      },
+      {
+        "slot": "barrel",
+        "name": "FSS 12.4\" Predator",
+        "effects": [
+          { "stat": "rangeThresholdsM", "operation": "multiply", "value": 0.75, "cell": "T2" },
+          { "stat": "adsMs", "operation": "add", "value": 0, "unit": "frames", "cell": "W2" }
+        ]
+      },
+      {
+        "slot": "stock",
+        "name": "Forge Tac Cqs",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": -1, "unit": "frames", "cell": "Z2" }
+        ]
+      },
+      {
+        "slot": "laser",
+        "name": "Tac Laser",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": -2, "unit": "frames", "cell": "AA2" }
+        ]
+      },
+      {
+        "slot": "rearGrip",
+        "name": "Stippled Grip Tape",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": -1, "unit": "frames", "cell": "AB2" }
+        ]
+      },
+      {
+        "slot": "stock",
+        "name": "No Stock",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": -2, "unit": "frames", "cell": "AC2" }
+        ]
+      },
+      {
+        "slot": "muzzle",
+        "name": "Lightweight Suppressor",
+        "effects": [
+          { "stat": "rangeThresholdsM", "operation": "multiply", "value": 0.75, "cell": "AE2" }
+        ]
+      },
+      {
+        "slot": "muzzle",
+        "name": "Monolithic Suppressor",
+        "effects": [
+          { "stat": "rangeThresholdsM", "operation": "multiply", "value": 1.075, "cell": "AF2" }
+        ]
+      },
+      {
+        "slot": "perk",
+        "name": "Sleight of Hand",
+        "effects": [
+          { "stat": "reloadAddSeconds", "operation": "replace", "value": 0.98, "cell": "O2" }
+        ]
+      }
+    ],
+    "unmappedAttachments": [
+      {
+        "slot": "magazine",
+        "sourceLabel": "Ext mag 1",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": 0, "unit": "frames", "cell": "X2" }
+        ]
+      },
+      {
+        "slot": "magazine",
+        "sourceLabel": "Ext mag 2",
+        "effects": [
+          { "stat": "adsMs", "operation": "add", "value": 0, "unit": "frames", "cell": "Y2" }
+        ]
+      }
+    ],
+    "conversions": [
+      {
+        "slot": "magazine",
+        "sourceLabel": "M4 9mm kit",
+        "sourceRange": "B3:N3",
+        "stats": {
+          "damage": [22, 16, 14],
+          "torsoDamage": [25, 18, 15],
+          "headshotDamage": [35, 25, 22],
+          "shotsToKill": [5, 6, 7],
+          "torsoShotsToKill": [4, 6, 7],
+          "maxFireRateRpm": 1034,
+          "torsoTimeToKillMs": [174, 290, 348],
+          "rangeThresholdsM": [15, 26],
+          "adsMs": 150,
+          "sprintToFireMs": 230,
+          "reloadAddSeconds": 1.29
+        }
+      },
+      {
+        "slot": "magazine",
+        "sourceLabel": "M4 .458 kit",
+        "sourceRange": "B4:N4",
+        "stats": {
+          "damage": [48, 41],
+          "headshotDamage": [77, 66],
+          "shotsToKill": [3],
+          "maxFireRateRpm": 652,
+          "torsoTimeToKillMs": [184],
+          "reloadAddSeconds": 1.34
+        }
+      }
+    ]
+  }
+}

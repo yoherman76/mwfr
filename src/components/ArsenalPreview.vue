@@ -1,7 +1,7 @@
 <script setup>
 import { useId } from 'vue';
 import SiteIcon from './SiteIcon.vue';
-import WeaponImage from './WeaponImage.vue';
+import WeaponPhoto from './WeaponPhoto.vue';
 import WeaponStats from './WeaponStats.vue';
 import { families, weaponSlots } from '../data/catalog.js';
 
@@ -12,66 +12,39 @@ const titleId = useId();
 </script>
 
 <template>
-  <section class="arsenal-preview is-changing-view relative isolate grid min-h-[min(420px,calc(100dvh-var(--rail)-24px))] min-w-0 content-between gap-[clamp(28px,12dvh,96px)] min-[800px]:min-h-(--workspace-height) min-[800px]:gap-3"
-    :aria-labelledby="titleId">
-    <WeaponImage :weapon="weapon" detail class="arsenal-preview__image pointer-events-none absolute -z-1 object-contain" />
-    <div class="flex flex-wrap items-start justify-between gap-x-5 gap-y-1 px-2 py-2 sm:px-4">
-      <div>
-        <p class="mb-1 text-xs text-[#b8c5cf]">{{ families[weapon.family] }} · {{ weaponSlots[weapon.slot] }}</p>
-        <h2 :id="titleId" aria-live="polite" class="arsenal-preview__title wrap-anywhere text-[clamp(28px,4vw,48px)] leading-none font-bold tracking-[-.05em]">{{ weapon.name }}</h2>
+  <section class="arsenal-preview is-changing-view grid min-w-0 content-start gap-3" :aria-labelledby="titleId">
+    <header class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 pb-1">
+      <div class="min-w-0">
+        <p class="mb-1.5 text-sm text-(--control-muted)">{{ families[weapon.family] }} · {{ weaponSlots[weapon.slot] }}</p>
+        <h2 :id="titleId" aria-live="polite" class="arsenal-preview__title wrap-anywhere text-[clamp(34px,5vw,68px)] leading-none font-bold tracking-[-.05em]">{{ weapon.name }}</h2>
       </div>
-      <a :href="`#arma/${weapon.id}/clase`" class="inline-flex min-h-11 items-center gap-2 text-sm text-[#a6eaff] hover:underline"
+      <a :href="`#arma/${weapon.id}/clase`"
+        class="inline-flex min-h-11 items-center gap-3 rounded-(--control-radius) border border-(--control-border) bg-(--control-surface) px-4 text-sm font-semibold text-(--nav-accent) hover:border-(--nav-accent) hover:bg-(--nav-active) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--nav-accent)"
         @click="$emit('open-class', $event)">Clase recomendada <SiteIcon name="arrow" /></a>
+    </header>
+    <div class="arsenal-preview__stage grid place-items-center">
+      <WeaponPhoto :weapon="weapon" :aspect-ratio="2" panorama blend-surface class="relative w-full min-[741px]:w-[min(100cqw,200cqh)]" />
     </div>
-    <div class="arsenal-preview__stats border border-white/25 bg-[#0b1118]/90 px-3 py-2.5">
-      <h3 class="mb-2 flex items-baseline justify-between gap-2 border-b border-white/20 pb-1.5 text-sm font-semibold">
-        Estadísticas base <span class="text-xs font-normal text-[#b8c5cf]">0–100</span>
-      </h3>
-      <WeaponStats :weapon="weapon" inline />
-    </div>
+    <WeaponStats :weapon="weapon" class="arsenal-preview__stats is-visible" />
   </section>
 </template>
 
 <style scoped>
-.arsenal-preview {
-  --preview-inset: 8px;
-  overflow: clip;
-}
-
-.arsenal-preview__image {
-  top: 42%;
-  inset-inline-start: var(--preview-inset);
-  width: calc(100% - var(--preview-inset) * 2);
-  height: auto;
-  translate: 0 -50%;
-  filter: brightness(.83);
-  mask-image: radial-gradient(ellipse 63% 66% at 50% 49%, #000 57%, #000d 68%, transparent 91%);
-}
-
-.arsenal-preview__stats {
-  width: min(360px, calc(100% - var(--preview-inset) * 2));
-  margin: var(--preview-inset);
-}
-
-.arsenal-preview__title {
-  text-shadow: 0 2px 10px #10151b, 0 1px 3px #10151b;
-}
-
-@media (min-width: 640px) {
+@media (min-width: 741px) {
   .arsenal-preview {
-    --preview-inset: 16px;
+    container: class-panel / size;
+    height: var(--workspace-height, clamp(320px, 60dvh, 600px));
+    grid-template-columns: minmax(0, 1.75fr) minmax(232px, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: clamp(16px, 2vw, 32px);
   }
-}
 
-@media (min-width: 800px) {
-  .arsenal-preview__image {
-    top: auto;
-    bottom: var(--preview-inset);
-    width: min(
-      calc(100% - var(--preview-inset) * 2),
-      calc((var(--workspace-height, 420px) - var(--preview-inset) * 2) * 900 / 506)
-    );
-    translate: none;
+  .arsenal-preview__stage { container-type: size; }
+
+  .arsenal-preview__stats {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    align-self: center;
   }
 }
 </style>

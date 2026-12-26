@@ -23,7 +23,7 @@ const sortOptions = {
   control: 'Mayor control'
 };
 const categoryNavigation = ref(null);
-const arsenalNavigation = ref(null);
+const catalogBanner = ref(null);
 const arsenalToolbar = ref(null);
 const arsenalControlsHeight = ref(0);
 const workspace = ref(null);
@@ -86,15 +86,15 @@ async function showMore() {
 
 onMounted(() => {
   if (!props.classesPage) {
-    const navigation = arsenalNavigation.value;
+    const banner = catalogBanner.value.$el;
     const toolbar = arsenalToolbar.value;
     const measureControls = () => {
-      arsenalControlsHeight.value = navigation.offsetHeight + toolbar.offsetHeight;
+      arsenalControlsHeight.value = banner.offsetHeight + toolbar.offsetHeight;
     };
     measureControls();
     controlsObserver = new ResizeObserver(measureControls);
-    controlsObserver.observe(navigation);
-    controlsObserver.observe(toolbar);
+    controlsObserver.observe(banner, { box: 'border-box' });
+    controlsObserver.observe(toolbar, { box: 'border-box' });
   }
   const anchor = location.hash.slice(1);
   if ([catalogId, 'clases-destacadas', 'contenido'].includes(anchor)) {
@@ -126,7 +126,7 @@ function openWeapon(event) {
       :data-scroll-trigger="classesPage ? 'category-list' : undefined"
       :class="classesPage ? 'pb-[clamp(58px,7vw,104px)]' : 'min-h-[calc(100dvh-var(--rail))] pb-5'"
       aria-labelledby="catalog-title">
-      <CamoBanner :image="classesPage ? undefined : arsenalCamo" :dark="!classesPage"
+      <CamoBanner ref="catalogBanner" :image="classesPage ? undefined : arsenalCamo" :dark="!classesPage"
         :class="classesPage ? 'pt-[clamp(24px,3.8vw,64px)]' : 'pt-[clamp(16px,3.8dvh,38px)]'">
         <div class="frame flex justify-between gap-4 max-[650px]:flex-col max-[650px]:items-start"
           :class="classesPage ? 'items-center' : 'items-end'">
@@ -135,7 +135,7 @@ function openWeapon(event) {
           <SearchField id="weapon-search" ref="search" v-model="query"
             :label="classesPage ? 'Buscar clases por arma' : 'Buscar armas'" placeholder="Buscar un arma" @update:model-value="resetPagination(false)" />
         </div>
-        <div ref="arsenalNavigation" :class="classesPage ? 'mt-[clamp(16px,2.4vw,36px)]' : 'mt-4'">
+        <div :class="classesPage ? 'mt-[clamp(16px,2.4vw,36px)]' : 'mt-4'">
           <CategoryNavigation id="category-list" ref="categoryNavigation" v-model="family" :categories="categories"
             label="Familias de armas" :scrollable="!classesPage" />
         </div>

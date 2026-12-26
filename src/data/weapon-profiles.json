@@ -1,0 +1,622 @@
+{
+  "1911": {
+    "file": "1911.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      39.2,
+      67.2,
+      37.8,
+      68.9
+    ]
+  },
+  "357": {
+    "file": "357.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      38.4,
+      70.2,
+      37.8,
+      69.2
+    ]
+  },
+  "50-gs": {
+    "file": "50-gs.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      38.8,
+      72.8,
+      36.9,
+      71.7
+    ]
+  },
+  "725": {
+    "file": "725.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      16.7,
+      97.7,
+      37.5,
+      62.2
+    ]
+  },
+  "ak-47": {
+    "file": "ak-47.png",
+    "aspect": 2.0645,
+    "bounds": [
+      29.5,
+      95.3,
+      35.6,
+      74.7
+    ]
+  },
+  "an-94": {
+    "file": "an-94.png",
+    "aspect": 2.0645,
+    "bounds": [
+      14.5,
+      77.8,
+      45.0,
+      81.0
+    ]
+  },
+  "as-val": {
+    "file": "as-val.png",
+    "aspect": 2.0645,
+    "bounds": [
+      10.9,
+      82.7,
+      38.9,
+      72.8
+    ]
+  },
+  "aug": {
+    "file": "aug.png",
+    "aspect": 2.0645,
+    "bounds": [
+      35.5,
+      92.8,
+      33.6,
+      80.0
+    ]
+  },
+  "ax-50": {
+    "file": "ax-50.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      18.3,
+      91.7,
+      31.9,
+      59.7
+    ]
+  },
+  "combat-knife": {
+    "file": "combat-knife.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      38.0,
+      73.3,
+      37.8,
+      46.9
+    ]
+  },
+  "cr-56-amax": {
+    "file": "cr-56-amax.png",
+    "aspect": 2.0645,
+    "bounds": [
+      23.6,
+      85.9,
+      34.4,
+      76.4
+    ]
+  },
+  "crossbow": {
+    "file": "crossbow.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      11.2,
+      86.2,
+      34.7,
+      71.4
+    ]
+  },
+  "cx-9": {
+    "file": "cx-9.jpg",
+    "aspect": 1.7868,
+    "bounds": [
+      39.5,
+      86.4,
+      31.9,
+      62.8
+    ]
+  },
+  "dragunov": {
+    "file": "dragunov.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      15.9,
+      90.9,
+      31.4,
+      58.1
+    ]
+  },
+  "dual-kodachis": {
+    "file": "dual-kodachis.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      7.0,
+      67.8,
+      37.8,
+      48.3
+    ]
+  },
+  "ebr-14": {
+    "file": "ebr-14.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      24.2,
+      92.3,
+      36.1,
+      60.6
+    ]
+  },
+  "fal": {
+    "file": "fal.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      11.2,
+      92.8,
+      35.3,
+      62.8
+    ]
+  },
+  "fennec": {
+    "file": "fennec.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      35.9,
+      79.2,
+      28.1,
+      74.4
+    ]
+  },
+  "finn-lmg": {
+    "file": "finn-lmg.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      28.4,
+      89.5,
+      31.9,
+      60.0
+    ]
+  },
+  "fn-scar-17": {
+    "file": "fn-scar-17.png",
+    "aspect": 2.0645,
+    "bounds": [
+      20.0,
+      88.0,
+      28.9,
+      73.9
+    ]
+  },
+  "fr-5-56": {
+    "file": "fr-5-56.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      23.9,
+      89.1,
+      29.2,
+      75.0
+    ]
+  },
+  "grau-5-56": {
+    "file": "grau-5-56.png",
+    "aspect": 2.0645,
+    "bounds": [
+      33.6,
+      79.2,
+      37.5,
+      73.6
+    ]
+  },
+  "hdr": {
+    "file": "hdr.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      24.5,
+      97.2,
+      32.2,
+      58.1
+    ]
+  },
+  "holger-26": {
+    "file": "holger-26.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      22.8,
+      83.9,
+      37.8,
+      64.4
+    ]
+  },
+  "iso-apc9": {
+    "file": "iso-apc9.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      38.8,
+      84.2,
+      31.4,
+      67.2
+    ]
+  },
+  "jak-12": {
+    "file": "jak-12.jpg",
+    "aspect": 1.7766,
+    "bounds": [
+      23.3,
+      75.2,
+      33.6,
+      70.0
+    ]
+  },
+  "jokr": {
+    "file": "jokr.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      9.2,
+      87.0,
+      15.8,
+      78.6
+    ]
+  },
+  "kali-sticks": {
+    "file": "kali-sticks.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      15.8,
+      95.5,
+      40.0,
+      45.6
+    ]
+  },
+  "kar98k": {
+    "file": "kar98k.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      19.2,
+      87.8,
+      37.8,
+      58.6
+    ]
+  },
+  "kilo-141": {
+    "file": "kilo-141.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      22.8,
+      85.8,
+      29.2,
+      68.9
+    ]
+  },
+  "m13": {
+    "file": "m13.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      23.1,
+      85.2,
+      28.9,
+      68.6
+    ]
+  },
+  "m19": {
+    "file": "m19.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      38.4,
+      62.7,
+      36.7,
+      67.5
+    ]
+  },
+  "m4a1": {
+    "file": "m4a1.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      30.9,
+      88.0,
+      32.2,
+      66.4
+    ]
+  },
+  "m91": {
+    "file": "m91.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      13.4,
+      92.2,
+      31.1,
+      66.4
+    ]
+  },
+  "mg34": {
+    "file": "mg34.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      10.2,
+      92.0,
+      31.9,
+      60.0
+    ]
+  },
+  "mk2-carbine": {
+    "file": "mk2-carbine.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      26.6,
+      96.7,
+      38.9,
+      65.6
+    ]
+  },
+  "mk9-bruen": {
+    "file": "mk9-bruen.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      26.1,
+      92.7,
+      26.4,
+      63.6
+    ]
+  },
+  "model-680": {
+    "file": "model-680.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      30.2,
+      95.3,
+      35.8,
+      62.5
+    ]
+  },
+  "mp5": {
+    "file": "mp5.png",
+    "aspect": 2.0645,
+    "bounds": [
+      25.2,
+      82.7,
+      30.6,
+      78.1
+    ]
+  },
+  "mp7": {
+    "file": "mp7.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      29.1,
+      75.5,
+      33.1,
+      74.4
+    ]
+  },
+  "oden": {
+    "file": "oden.jpg",
+    "aspect": 1.7801,
+    "bounds": [
+      38.4,
+      93.9,
+      31.7,
+      66.7
+    ]
+  },
+  "origin-12-shotgun": {
+    "file": "origin-12-shotgun.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      39.7,
+      87.8,
+      32.5,
+      69.7
+    ]
+  },
+  "p90": {
+    "file": "p90.png",
+    "aspect": 2.0645,
+    "bounds": [
+      34.2,
+      74.8,
+      28.6,
+      63.1
+    ]
+  },
+  "pila": {
+    "file": "pila.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      9.2,
+      92.2,
+      36.7,
+      68.9
+    ]
+  },
+  "pkm": {
+    "file": "pkm.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      13.9,
+      93.3,
+      31.9,
+      66.9
+    ]
+  },
+  "pp19-bizon": {
+    "file": "pp19-bizon.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      25.3,
+      86.4,
+      32.2,
+      62.2
+    ]
+  },
+  "r9-0-shotgun": {
+    "file": "r9-0-shotgun.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      22.7,
+      83.8,
+      31.4,
+      68.6
+    ]
+  },
+  "raal-mg": {
+    "file": "raal-mg.png",
+    "aspect": 2.0645,
+    "bounds": [
+      9.5,
+      92.7,
+      32.5,
+      74.4
+    ]
+  },
+  "ram-7": {
+    "file": "ram-7.png",
+    "aspect": 2.0645,
+    "bounds": [
+      31.2,
+      82.0,
+      33.1,
+      76.7
+    ]
+  },
+  "renetti": {
+    "file": "renetti.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      34.5,
+      63.1,
+      38.1,
+      70.3
+    ]
+  },
+  "riot-shield": {
+    "file": "riot-shield.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      42.2,
+      57.7,
+      15.3,
+      61.9
+    ]
+  },
+  "rpg-7": {
+    "file": "rpg-7.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      8.0,
+      91.6,
+      33.9,
+      63.3
+    ]
+  },
+  "rytec-amr": {
+    "file": "rytec-amr.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      23.1,
+      79.1,
+      34.7,
+      59.2
+    ]
+  },
+  "sa87": {
+    "file": "sa87.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      25.3,
+      92.7,
+      33.1,
+      72.8
+    ]
+  },
+  "sks": {
+    "file": "sks.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      12.7,
+      71.4,
+      40.0,
+      58.3
+    ]
+  },
+  "sp-r-208": {
+    "file": "sp-r-208.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      18.3,
+      91.2,
+      39.7,
+      61.7
+    ]
+  },
+  "strela-p": {
+    "file": "strela-p.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      12.5,
+      89.7,
+      28.3,
+      63.9
+    ]
+  },
+  "striker-45": {
+    "file": "striker-45.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      31.6,
+      83.6,
+      28.6,
+      75.8
+    ]
+  },
+  "sykov": {
+    "file": "sykov.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      41.9,
+      63.1,
+      38.1,
+      68.9
+    ]
+  },
+  "uzi": {
+    "file": "uzi.png",
+    "aspect": 2.0645,
+    "bounds": [
+      26.4,
+      81.1,
+      36.1,
+      72.8
+    ]
+  },
+  "vlk-rogue": {
+    "file": "vlk-rogue.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      29.5,
+      82.0,
+      35.0,
+      60.6
+    ]
+  },
+  "x16": {
+    "file": "x16.jpg",
+    "aspect": 1.7785,
+    "bounds": [
+      44.2,
+      69.7,
+      39.2,
+      70.6
+    ]
+  }
+}

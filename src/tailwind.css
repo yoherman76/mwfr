@@ -29,6 +29,9 @@
     --nav-accent: #8be6ff;
     --nav-active: #24516a;
     --nav-active-line: #bdefff;
+    --guide-rose: #ffa7a9;
+    --guide-amber: #f3cf7f;
+    --guide-green: #addf9d;
     --nav-gap: 5px;
     --gutter: clamp(18px, 2.5vw, 36px);
     --motion-standard: 230ms;

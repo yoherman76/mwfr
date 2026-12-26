@@ -19,7 +19,7 @@ onMounted(() => revealOnScroll(featuredList.value));
 </script>
 
 <template>
-  <section id="clases-destacadas" data-scroll-section class="camo-showcase bg-black py-[clamp(18px,3.5dvh,36px)] text-white [@media(max-height:650px)]:py-3" aria-labelledby="classes-title">
+  <section id="clases-destacadas" data-scroll-section class="camo-showcase flex flex-col justify-center bg-black py-[clamp(18px,3.5dvh,36px)] text-white [@media(max-height:650px)]:py-3" aria-labelledby="classes-title">
     <div class="frame">
       <div class="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-t border-white/40 pt-3">
         <h2 id="classes-title" class="text-[clamp(23px,3vw,42px)] leading-[.98] font-bold tracking-[-.06em]">Clases destacadas</h2>

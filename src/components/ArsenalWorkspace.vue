@@ -41,7 +41,7 @@ defineExpose({ resetScroll: () => list.value.scrollTo(0, 0) });
 
 <template>
   <div ref="workspace"
-    class="grid gap-4 min-[800px]:grid-cols-[minmax(245px,1fr)_minmax(0,2.4fr)] min-[800px]:gap-[clamp(16px,2vw,32px)] min-[800px]:[--workspace-height:max(300px,calc(100dvh-var(--rail)-var(--arsenal-controls-height)-20px))]"
+    class="grid gap-4 min-[800px]:grid-cols-[clamp(245px,22%,310px)_minmax(0,1fr)] min-[800px]:gap-[clamp(16px,2vw,32px)] min-[800px]:[--workspace-height:max(300px,calc(100dvh-var(--rail)-var(--arsenal-controls-height)-20px))]"
     :style="{ '--arsenal-controls-height': `${controlsHeight}px` }">
     <div id="weapon-list" ref="list"
       class="grid auto-cols-[clamp(128px,40vw,176px)] grid-flow-col navigation-gap overflow-x-auto pb-2 min-[800px]:h-(--workspace-height) min-[800px]:auto-rows-max min-[800px]:grid-flow-row min-[800px]:auto-cols-auto min-[800px]:overflow-x-hidden min-[800px]:overflow-y-auto min-[800px]:pr-1 min-[800px]:pb-0"

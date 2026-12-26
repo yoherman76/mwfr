@@ -1,16 +1,17 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue';
-import AttachmentIcon from './AttachmentIcon.vue';
+import classCamo from '../assets/camuflajes/originales/primera-tanda/damasco-metalico-iridiscente.png';
 import NavigationButton from './NavigationButton.vue';
 import SiteIcon from './SiteIcon.vue';
 import SourceLink from './SourceLink.vue';
-import WeaponImage from './WeaponImage.vue';
+import WeaponClassPhoto from './WeaponClassPhoto.vue';
+import WeaponPhoto from './WeaponPhoto.vue';
 import WeaponStats from './WeaponStats.vue';
-import { families, featured, noAttachmentRoles, slotNames, weaponById, weaponSlots } from '../data/catalog.js';
+import { families, featured, noAttachmentRoles, weaponById, weaponSlots } from '../data/catalog.js';
 import loadouts from '../data/loadouts.json';
+import measurements from '../data/weapon-measurements.json';
 
 const props = defineProps({ catalogId: { type: String, required: true } });
-const base = import.meta.env.BASE_URL;
 const modal = ref(null);
 const panel = ref(null);
 const closeButton = ref(null);
@@ -19,7 +20,25 @@ const view = ref('estadisticas');
 const changingView = ref(false);
 const tabs = { estadisticas: 'Estadísticas', clase: 'Clase recomendada' };
 const build = computed(() => loadouts[weapon.value?.id]);
+const measurement = computed(() => measurements[weapon.value?.id]);
+const selectedSlot = ref(null);
+const classAttachments = computed(() => {
+  if (!measurement.value || !build.value) return [];
+  return build.value.attachments.map(([slot, name]) =>
+    measurement.value.attachments.find(attachment => attachment.slot === slot && attachment.name === name) ?? { slot, name }
+  );
+});
+const visibleEffects = computed(() => {
+  if (view.value !== 'clase') return [];
+  if (!selectedSlot.value) return classAttachments.value;
+  return classAttachments.value.filter(({ slot }) => slot === selectedSlot.value);
+});
 const recommendation = computed(() => featured.find(({ id }) => id === weapon.value?.id));
+
+function selectAttachment({ slot }) {
+  selectedSlot.value = selectedSlot.value === slot ? null : slot;
+}
+
 let currentHash;
 let opener;
 let statVisibility;
@@ -44,6 +63,7 @@ async function syncRoute() {
   const restoreTabFocus = document.activeElement?.matches('[data-detail-tab]');
   changingView.value = dialog.open && weapon.value === selected;
   currentHash = hash;
+  selectedSlot.value = null;
   weapon.value = selected;
   view.value = requestedView ?? 'estadisticas';
   statVisibility?.disconnect();
@@ -107,12 +127,14 @@ defineExpose({ followLink });
 
 <template>
   <dialog id="weapon-detail" ref="modal" aria-labelledby="detail-title"
-    class="m-auto h-[700px] max-h-[calc(100dvh-48px)] w-[min(1220px,100%-48px)] max-w-none overflow-hidden rounded-3xl bg-white text-black backdrop:bg-black/65 max-[740px]:max-h-[calc(100dvh-20px)] max-[740px]:w-[calc(100%-20px)] max-[740px]:rounded-[18px] [--detail-inset:clamp(18px,2.4vw,32px)]"
+    class="detail-dialog m-auto isolate max-w-none overflow-hidden rounded-3xl bg-(--page-surface-dark) text-(--control-text) backdrop:bg-black/65 max-[740px]:rounded-[18px] [--detail-inset:clamp(18px,2.4vw,32px)]"
     @click.self="closeDetail" @cancel.prevent="closeDetail">
     <div v-if="weapon" class="grid h-full grid-rows-[auto_minmax(0,1fr)]">
-      <header class="grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-[clamp(12px,2vw,24px)] border-b border-(--control-border) bg-(--page-surface-dark) px-(--detail-inset) text-(--control-text) py-(--detail-header-padding) [--detail-header-padding:clamp(14px,1.8vw,22px)] max-[740px]:grid-cols-[minmax(0,1fr)_auto] max-[740px]:gap-y-[9px]">
+      <header :class="{ 'detail-header--class': view === 'clase' }"
+        :style="view === 'clase' ? { '--class-camo': `url(${JSON.stringify(classCamo)})` } : undefined"
+        class="detail-header grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-[clamp(12px,2vw,24px)] border-b border-(--control-border) bg-(--page-surface-dark) px-(--detail-inset) text-(--control-text) py-(--detail-header-padding) [--detail-header-padding:clamp(14px,1.8vw,22px)] max-[740px]:grid-cols-[minmax(0,1fr)_auto] max-[740px]:gap-y-[9px]">
         <div>
-          <p class="mb-1 text-[13px] text-(--control-muted)">{{ families[weapon.family] }} · {{ weaponSlots[weapon.slot] }}</p>
+          <p class="detail-weapon-category mb-1 text-[13px] text-(--control-muted)">{{ families[weapon.family] }} · {{ weaponSlots[weapon.slot] }}</p>
           <h2 id="detail-title" class="wrap-anywhere text-[clamp(31px,4.7vw,60px)] leading-[.96] font-bold tracking-[-.06em]">{{ weapon.name }}</h2>
         </div>
         <button ref="closeButton" type="button" aria-label="Cerrar ficha" autofocus
@@ -127,39 +149,26 @@ defineExpose({ followLink });
         </nav>
       </header>
 
-      <div class="grid grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] grid-rows-[minmax(0,1fr)] gap-x-[clamp(22px,2.8vw,36px)] gap-y-5 p-(--detail-inset) max-[740px]:grid-cols-1 max-[740px]:grid-rows-[auto_minmax(0,1fr)]">
-        <div class="grid aspect-[900/506] max-h-full w-full grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center place-self-center max-[740px]:max-h-[min(220px,30dvh,max(0px,100dvh-250px))]">
-          <WeaponImage :weapon="weapon" detail class="h-auto max-h-full w-auto rounded-[13px] bg-tile object-contain" />
-        </div>
-        <div :key="`${weapon.id}/${view}`" ref="panel" role="region" tabindex="0" :aria-label="tabs[view]" :class="{ 'is-changing-view': changingView }"
-          class="-m-[5px] min-h-0 overflow-auto overscroll-contain scroll-py-[5px] p-[5px]">
-          <template v-if="view === 'estadisticas'">
-            <p class="text-[13px] leading-[1.4] text-muted">Índices base del juego en una escala de 0 a 100.</p>
-            <WeaponStats :weapon="weapon" />
-          </template>
+      <div :key="`${weapon.id}/${view}`" ref="panel" role="region" tabindex="0" :aria-label="tabs[view]"
+        class="detail-content class-content min-h-0 overflow-auto overscroll-contain px-(--detail-inset) py-1 min-[381px]:py-2 min-[741px]:py-3"
+        :class="{ 'is-changing-view': changingView }">
+        <div class="class-detail-grid grid min-h-full content-center items-center">
+          <div v-if="view === 'clase' && build" class="class-visual min-w-0">
+            <h3 v-if="recommendation" class="mb-2 text-sm font-semibold text-(--control-muted) min-[1200px]:text-base max-[741px]:sr-only [@media(max-height:520px)]:sr-only">{{ recommendation.role }}</h3>
+            <WeaponClassPhoto :weapon="weapon" :attachments="build.attachments" :selectable="Boolean(measurement)"
+              :selected-slot="selectedSlot" @select-attachment="selectAttachment" />
+            <SourceLink :url="build.source" compact :class="{ 'max-[741px]:sr-only max-[741px]:focus:not-sr-only': measurement }">
+              Fuente de los accesorios
+            </SourceLink>
+          </div>
+          <WeaponPhoto v-else :weapon="weapon" :aspect-ratio="2" panorama blend-surface
+            class="class-visual base-photo relative w-full justify-self-center" />
+          <WeaponStats v-if="view === 'estadisticas' || build" :weapon="weapon" :attachments="visibleEffects">
+            <button v-if="selectedSlot" type="button" class="text-xs text-(--nav-accent) underline"
+              @click="selectedSlot = null">Ver clase</button>
+          </WeaponStats>
           <p v-else-if="weapon.slot === 'special'" class="text-sm leading-normal">El MGL-32 aparece en campaña y Operaciones Especiales. El multijugador estándar no ofrece una clase para esta arma.</p>
-          <template v-else>
-            <h3 class="mb-[7px] text-[clamp(23px,2.45vw,31px)] leading-[1.04] font-bold tracking-[-.045em]">
-              {{ recommendation?.role ?? (build ? 'Accesorios' : 'Equipamiento') }}
-            </h3>
-            <template v-if="build">
-              <p class="text-[13px] leading-[1.4] text-muted">Nombres de los accesorios en inglés.</p>
-              <dl class="mt-4 mb-1">
-                <div v-for="[slot, name, thumbnail] in build.attachments" :key="slot" class="relative grid min-h-14 content-center gap-[3px] border-t border-[#ddd] py-2 pl-[68px]">
-                  <dt class="text-xs text-muted">
-                    <span class="absolute top-1/2 left-0 grid h-10 w-14 -translate-y-1/2 place-items-center overflow-hidden rounded-md bg-[#f0f0f0]" aria-hidden="true">
-                      <img v-if="thumbnail" class="size-full object-contain" :src="`${base}images/attachments/${encodeURIComponent(thumbnail)}`" alt="" width="56" height="40" loading="lazy" decoding="async">
-                      <AttachmentIcon v-else :slot="slot" />
-                    </span>
-                    {{ slotNames[slot] }}
-                  </dt>
-                  <dd class="wrap-anywhere text-sm font-[650]">{{ name }}</dd>
-                </div>
-              </dl>
-              <SourceLink :url="build.source" compact>Fuente de los accesorios</SourceLink>
-            </template>
-            <p v-else class="text-sm leading-normal">{{ noAttachmentRoles[weapon.id] }} Se equipa sin accesorios del Armero.</p>
-          </template>
+          <p v-else class="text-sm leading-normal">{{ noAttachmentRoles[weapon.id] }} Se equipa sin accesorios del Armero.</p>
         </div>
       </div>
     </div>
@@ -168,10 +177,86 @@ defineExpose({ followLink });
 
 <style scoped>
 @media (forced-colors: none) {
+  .detail-header--class {
+    background-image:
+      linear-gradient(color-mix(in srgb, var(--page-surface-dark) 58%, transparent),
+        color-mix(in srgb, var(--page-surface-dark) 80%, transparent)),
+      var(--class-camo);
+    background-position: center;
+    background-size: cover;
+  }
+}
+
+.detail-content { scrollbar-width: none; }
+
+.class-content { container: class-panel / size; }
+
+.class-detail-grid {
+  grid-template-columns: minmax(0, 1.75fr) minmax(272px, 1fr);
+  gap: clamp(20px, 3vw, 56px);
+}
+
+@media (min-width: 741px) and (min-height: 521px) {
+  .class-visual {
+    /* Leave room for both attachment rows, the class title and its source. */
+    width: min(100%, max(340px, calc((100cqh - 184px) * 2)));
+    justify-self: center;
+  }
+}
+
+.detail-dialog {
+  width: min(1680px, calc(100% - 48px));
+  height: min(900px, calc(100dvh - 40px));
+  max-height: none;
+}
+
+@media (max-width: 740px), (max-height: 520px) {
+  .class-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .base-photo { max-width: max(100px, calc((100cqh - 280px) * 2)); }
+
+  .detail-dialog {
+    width: calc(100% - 12px);
+    height: calc(100dvh - 12px);
+    --detail-inset: 10px;
+  }
+}
+
+@media (min-width: 560px) and (max-height: 520px) {
+  .class-detail-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); }
+  .base-photo { max-width: 200cqh; }
+  .detail-header nav {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .detail-header { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .detail-header > button { grid-column: 3; }
+}
+
+@media (max-width: 740px), (max-height: 640px) {
+  .detail-header {
+    --detail-header-padding: 7px;
+    row-gap: 4px;
+  }
+
+  .detail-header [data-detail-tab] { min-height: 2rem; }
+  .detail-header h2 { font-size: clamp(24px, 5vw, 36px); }
+}
+
+@media (max-width: 380px) and (max-height: 620px), (min-width: 560px) and (max-height: 520px) {
+  .detail-header .detail-weapon-category {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+
+@media (forced-colors: none) {
   [data-detail-tab] {
     --tab-hover-bg: linear-gradient(to top, color-mix(in srgb, var(--nav-active) 65%, transparent), transparent);
     --tab-active-bg: linear-gradient(to top, color-mix(in srgb, var(--nav-active) 90%, transparent), transparent);
-    border: 0;
   }
 
   [data-detail-tab]:is(:hover, [aria-current="page"], :focus-visible) {
