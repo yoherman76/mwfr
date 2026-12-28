@@ -140,7 +140,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <main id="contenido" tabindex="-1" class="maps-guide">
+  <main id="contenido" tabindex="-1" class="maps-guide [--frame-max:1560px]">
     <div ref="directoryHeader">
       <CamoBanner :image="mapsCamo" dark class="guide-heading">
         <div class="frame section-heading">
@@ -201,6 +201,10 @@ onBeforeUnmount(() => {
                 </template>
               </div>
               <MapLegend v-if="view === 'zones'" title="Zonas del plano" :entries="map.zones" ordered />
+              <template v-else-if="view === 'hardpoint'">
+                <MapLegend v-for="rotation in map.rotations" :key="rotation.title ?? rotation.source"
+                  :title="rotation.title ?? 'Orden de rotación'" :entries="rotation.points" ordered />
+              </template>
               <MapLegend v-else-if="view === 'tactical' && !map.zonesImage" title="Lugares destacados" :entries="map.zones" />
             </div>
             <div>
@@ -211,6 +215,9 @@ onBeforeUnmount(() => {
                   <span class="nav-tab grid min-h-13 place-items-center px-3.5 py-1 text-center text-sm leading-tight sm:text-base">{{ title }}</span>
                 </label>
               </fieldset>
+              <h3 v-else class="mb-4 flex min-h-13 items-center px-3.5 text-sm font-semibold text-(--control-muted) sm:mb-5 sm:text-base">
+                Mapa táctico
+              </h3>
 
               <div :key="view" :class="{ 'is-changing-view': changingView }">
                 <template v-if="view === 'hardpoint'">
@@ -218,7 +225,6 @@ onBeforeUnmount(() => {
                     <h3 v-if="rotation.title" class="mb-2.5 text-lg font-bold">{{ rotation.title }}</h3>
                     <MapFigure v-if="rotationImage(rotation)" :image="rotationImage(rotation)" :markers="rotation.markers"
                       @expand="enlargeMap(rotationImage(rotation), $event, rotation.markers)" />
-                    <MapLegend title="Orden de rotación" :entries="rotation.points" ordered />
                   </div>
                 </template>
                 <template v-else>
@@ -236,10 +242,11 @@ onBeforeUnmount(() => {
     </Transition>
 
     <dialog ref="imageDialog" aria-labelledby="map-image-title" closedby="any" @close="restoreImageFocus"
-      class="fixed inset-0 m-auto max-h-[calc(100dvh-24px)] w-[calc(100%-24px)] overflow-auto rounded-xl bg-tile p-3 text-white backdrop:bg-black/80">
-      <header class="mb-2 flex items-center justify-between gap-3">
-        <h2 id="map-image-title" class="text-sm font-semibold">{{ enlargedMap?.image.alt }}</h2>
-        <button type="button" class="grid size-11 shrink-0 place-items-center rounded-full bg-white/10 text-xl hover:bg-white/20"
+      class="map-dialog fixed inset-0 m-auto max-w-none overflow-auto rounded-xl border-0 bg-(--page-surface-dark) text-(--control-text) shadow-2xl outline outline-(--control-border) backdrop:bg-black/55 backdrop:backdrop-blur-sm"
+      :style="enlargedMap && { '--dialog-map-ratio': enlargedMap.image.width / enlargedMap.image.height }">
+      <header class="map-dialog-header flex items-center justify-between gap-3">
+        <h2 id="map-image-title" class="truncate text-sm font-semibold">{{ enlargedMap?.image.alt }}</h2>
+        <button type="button" class="grid size-11 shrink-0 place-items-center rounded-full bg-(--control-surface) text-xl hover:text-(--nav-accent) focus-visible:-outline-offset-2"
           aria-label="Cerrar mapa ampliado" autofocus @click="imageDialog.close()">
           <SiteIcon name="close" />
         </button>
@@ -248,3 +255,23 @@ onBeforeUnmount(() => {
     </dialog>
   </main>
 </template>
+
+<style scoped>
+.map-dialog {
+  --dialog-edge: clamp(16px, 5vw, 72px);
+  --dialog-padding: 12px;
+  --dialog-header: 44px;
+  --dialog-gap: 8px;
+  --dialog-height: 82dvh;
+  --image-height: max(1px, calc(var(--dialog-height) - 2 * var(--dialog-padding) - var(--dialog-header) - var(--dialog-gap)));
+  width: min(1200px, calc(100% - 2 * var(--dialog-edge)), calc(var(--image-height) * var(--dialog-map-ratio, 1) + 2 * var(--dialog-padding)));
+  max-height: var(--dialog-height);
+  min-width: calc(var(--dialog-header) + 2 * var(--dialog-padding));
+  padding: var(--dialog-padding);
+}
+
+.map-dialog-header {
+  height: var(--dialog-header);
+  margin-bottom: var(--dialog-gap);
+}
+</style>

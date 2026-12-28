@@ -3,12 +3,13 @@ import FieldUpgradeImage from './FieldUpgradeImage.vue';
 import PerkEmblem from './PerkEmblem.vue';
 
 defineProps({ entry: { type: Object, required: true } });
+const pouchImage = `url("${import.meta.env.BASE_URL}images/guide/pouch.webp")`;
 </script>
 
 <template>
   <article class="preview" :class="{ 'field-preview': entry.image }" aria-labelledby="entry-title">
     <div class="scene" aria-hidden="true">
-      <div v-if="entry.slot" class="pouch">
+      <div v-if="entry.slot" class="pouch" :style="{ '--pouch-image': pouchImage }">
         <div class="patch">
           <PerkEmblem :key="entry.name" :perk="entry" class="thread" />
         </div>
@@ -69,7 +70,7 @@ defineProps({ entry: { type: Object, required: true } });
   position: relative;
   aspect-ratio: 3 / 2;
   width: min(100cqw, 150cqh);
-  background: url('/images/guide/pouch.webp') center / contain no-repeat;
+  background: var(--pouch-image) center / contain no-repeat;
 }
 
 /* Keep the ink registered to the stitching as the pouch scales. */

@@ -19,6 +19,7 @@ const renderBlockingEntry = {
 };
 
 export default defineConfig({
+  base: '/mwfr/',
   plugins: [vue(), tailwindcss(), renderBlockingEntry],
   appType: 'mpa',
   build: {
